@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-25",
+  "grid": [
+    "F#####B##",
+    "L###SCOTT",
+    "I##G##O##",
+    "G#CRICKET",
+    "H##A##S#E",
+    "TRUMP###A",
+    "###M####M",
+    "#ABYSS###",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "FLIGHT",
+      "clue": "Next month could see an un-crewed return to _____ of Boeing’s Starliner capsule, which underwent a near-total over...",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Problematic capsules to next-gen moon landers: Nasa looks to bigger horizons in 2027",
+        "url": "https://www.theguardian.com/science/2026/dec/25/nasa-2027-plans",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "BOOKS",
+      "clue": "Children’s and teens roundup – the best new picture _____ and novels",
+      "topic": "entertainment",
+      "source": {
+        "title": "Children’s and teens roundup – the best new picture books and novels",
+        "url": "https://www.theguardian.com/books/2026/dec/25/childrens-and-teens-roundup-the-best-new-picture-books-and-novels",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "SCOTT",
+      "clue": "...d woman \"maneuvering her career the way she wants to.\" _____ latest album is To Whom This May Concern .",
+      "topic": "entertainment",
+      "source": {
+        "title": "Singer Jill Scott is doing what she wants: 'Everything has led me to this place'",
+        "url": "https://www.npr.org/2026/12/25/nx-s1-6088801/singer-jill-scott-is-doing-what-she-wants-everything-has-led-me-to-this-place",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "GRAMMY",
+      "clue": "The _____-winning singer describes herself as a 53-year-old woman \"maneuve...",
+      "topic": "entertainment",
+      "source": {
+        "title": "Singer Jill Scott is doing what she wants: 'Everything has led me to this place'",
+        "url": "https://www.npr.org/2026/12/25/nx-s1-6088801/singer-jill-scott-is-doing-what-she-wants-everything-has-led-me-to-this-place",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "CRICKET",
+      "clue": "Test your knowledge with BBC Sport's big _____ quiz of 2026.",
+      "topic": "sports",
+      "source": {
+        "title": "BBC Sport's big cricket quiz of the year",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "TEAM",
+      "clue": "Premier League fans assess the season so far",
+      "topic": "sports",
+      "source": {
+        "title": "‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far",
+        "url": "https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "TRUMP",
+      "clue": "...ed return of Boeing’s Starliner as timeline looms over _____’s directive to land Americans on the moon A problematic crew cap...",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Problematic capsules to next-gen moon landers: Nasa looks to bigger horizons in 2027",
+        "url": "https://www.theguardian.com/science/2026/dec/25/nasa-2027-plans",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "ABYSS",
+      "clue": "Teetering on the edge of an _____? It’s Dominik Diamond’s gaming review of 2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Teetering on the edge of an abyss? It’s Dominik Diamond’s gaming review of 2026",
+        "url": "https://www.theguardian.com/games/2026/dec/25/dominik-diamond-gaming-review-of-2026",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "CRICKET"
+        },
+        {
+          "word": "6D",
+          "guess": "TEAM"
+        },
+        {
+          "word": "2D",
+          "guess": "BOOKS"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "SCOTT"
+        },
+        {
+          "word": "2D",
+          "guess": "BOOKS"
+        },
+        {
+          "word": "4D",
+          "guess": "GRAMMY"
+        },
+        {
+          "word": "5A",
+          "guess": "CRICKET"
+        },
+        {
+          "word": "8A",
+          "guess": "ABYSS"
+        },
+        {
+          "word": "6D",
+          "guess": "TEAM"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "FLIGHT"
+        },
+        {
+          "word": "7A",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    }
+  ]
+}

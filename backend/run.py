@@ -22,13 +22,16 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+import shutil
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import List, Tuple
 
 ROOT = Path(__file__).resolve().parent
+REPO_ROOT = ROOT.parent
 OUTPUT_DIR = ROOT / "output"
 POLICY_DIR = ROOT / "data" / "policy_history"
+FRONTEND_PUBLIC_OUTPUT = REPO_ROOT / "frontend" / "public" / "output"
 
 from engine.creator import CreatorAgent, CreatorPolicy
 from engine.extractor import extract_candidates
@@ -186,7 +189,11 @@ def main() -> int:
         )
 
     _write_json(OUTPUT_DIR / "improvement_log.json", improvement_log)
-    print(f"\nSaved outputs to {OUTPUT_DIR}/")
+    # Sync generated JSON files to frontend/public/output for the React app
+    FRONTEND_PUBLIC_OUTPUT.mkdir(parents=True, exist_ok=True)
+    for json_file in OUTPUT_DIR.glob("*.json"):
+        shutil.copy2(json_file, FRONTEND_PUBLIC_OUTPUT / json_file.name)
+    print(f"\nSaved outputs to {OUTPUT_DIR}/ (synced to frontend/public/output/)")
     print(f"Overall check_puzzle.py status: {'ALL PASS' if all_ok else 'SOME FAILED'}")
     return 0 if all_ok else 1
 

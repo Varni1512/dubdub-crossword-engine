@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-26",
+  "grid": [
+    "########C",
+    "########A",
+    "######M#S",
+    "#L###TEST",
+    "#E#R##X##",
+    "#A#IDRIS#",
+    "#G#V##C##",
+    "#U#EUROPE",
+    "KEIR#####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "CAST",
+      "clue": "Dogs bark and voices chatter throughout, while a softly padded melody curls around them, lending the scene a wistful _____.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The best songs of 2026 … you might not have heard",
+        "url": "https://www.theguardian.com/culture/2026/dec/26/best-songs-2026-you-might-not-have-heard",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "MEXICO",
+      "clue": "...gue game is never going to match the operatic drama of _____ v England in the Azteca or Argentina v Egypt in Atlanta .",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson",
+        "url": "https://www.theguardian.com/football/2026/dec/26/premier-league-tighter-than-ever-pep-guardiola-football",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "LEAGUE",
+      "clue": "...reasingly persistent gripe that no side in the Premier _____ is playing especially well.",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson",
+        "url": "https://www.theguardian.com/football/2026/dec/26/premier-league-tighter-than-ever-pep-guardiola-football",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 6,
+      "answer": "TEST",
+      "clue": "England bowling coach Eric Simons looks back on the first day of the _____ at Centurion.",
+      "topic": "sports",
+      "source": {
+        "title": "Test Match Special Podcast",
+        "url": "https://www.bbc.co.uk/sounds/play/p0pw73fy?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "RIVER",
+      "clue": "The government said it will fund a new two-mile walk along the _____ Brent that will connect parks.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "New national walking routes to be created alongside rivers in England",
+        "url": "https://www.bbc.co.uk/news/articles/cqvggxd45rkeo?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "answer": "IDRIS",
+      "clue": "It’s presented by _____ Elba – whose career was essentially enabled by a Trust grant he...",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Trust review – longtime friends Idris Elba and King Charles have brilliant chemistry",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-trust-review-netflix-idris-elba-king-charles-brilliant-chemistry",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 4,
+      "answer": "EUROPE",
+      "clue": "‘Darkest accessible skies in _____’: astronomers back reserve in Scottish Highlands",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Darkest accessible skies in Europe’: astronomers back reserve in Scottish Highlands",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/26/astronomers-stargazers-dark-sky-reserve-scottish-highlands",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "KEIR",
+      "clue": "Flounce of the year? _____ – it’s our 2026 alternative politics awards | John Crace",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Flounce of the year? Keir – it’s our 2026 alternative politics awards | John Crace",
+        "url": "https://www.theguardian.com/politics/2026/dec/26/john-crace-2026-alternative-politics-awards",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "TEST"
+        },
+        {
+          "word": "2D",
+          "guess": "MEXICO"
+        },
+        {
+          "word": "7A",
+          "guess": "EUROPE"
+        },
+        {
+          "word": "3D",
+          "guess": "LEAGUE"
+        },
+        {
+          "word": "8A",
+          "guess": "KEIR"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CAST"
+        },
+        {
+          "word": "7A",
+          "guess": "EUROPE"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "RIVER"
+        },
+        {
+          "word": "7A",
+          "guess": "EUROPE"
+        },
+        {
+          "word": "8A",
+          "guess": "KEIR"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

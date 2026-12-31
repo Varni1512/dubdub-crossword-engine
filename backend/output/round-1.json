@@ -1,0 +1,212 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-24",
+  "grid": [
+    "FRANCE###",
+    "T#######U",
+    "SEASON##K",
+    "E#L#####R",
+    "##B#M###A",
+    "TRUCE###I",
+    "##M#T###N",
+    "###FARAGE",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "FRANCE",
+      "clue": "...NBA All-Star-esque third-place win over _____ , there would never have...",
+      "topic": "sports",
+      "source": {
+        "title": "Harry Kane and the gamble that paid off to make him the best in the world",
+        "url": "https://www.theguardian.com/football/2026/dec/24/harry-kane-gamble-best-world-bayern-munich-england",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "FTSE",
+      "clue": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the _____ 100.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+        "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "UKRAINE",
+      "clue": "Musk's SpaceX says it restricted satellite speeds in _____ over drone warfare",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+        "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "SEASON",
+      "clue": "...turning the name of the _____ into a purposeful verb: “Wintering...",
+      "topic": "entertainment",
+      "source": {
+        "title": "Wintering by Katherine May audiobook review – finding joy in the season",
+        "url": "https://www.theguardian.com/books/2026/dec/24/wintering-by-katherine-may-audiobook-review-finding-joy-in-the-season",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "ALBUM",
+      "clue": "...culture of 2026 A magical _____ in two distinct halves, showing...",
+      "topic": "entertainment",
+      "source": {
+        "title": "The 10 best folk albums of 2026",
+        "url": "https://www.theguardian.com/music/2026/dec/24/the-10-best-folk-albums-of-2026",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "META",
+      "clue": "Sale of _____ smart glasses banned in Netherlands",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sale of Meta smart glasses banned in Netherlands",
+        "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "TRUCE",
+      "clue": "US and China agree to extend trade _____ by six months",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US and China agree to extend trade truce by six months",
+        "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 4,
+      "answer": "FARAGE",
+      "clue": "_____ taxes not being investigated by HMRC, Reform UK says",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Farage taxes not being investigated by HMRC, Reform UK says",
+        "url": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 0
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 0
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "FTSE"
+        },
+        {
+          "word": "7A",
+          "guess": "FARAGE"
+        },
+        {
+          "word": "5D",
+          "guess": "META"
+        },
+        {
+          "word": "2D",
+          "guess": "UKRAINE"
+        },
+        {
+          "word": "6A",
+          "guess": "TRUCE"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}
