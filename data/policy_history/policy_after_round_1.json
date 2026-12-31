@@ -1,0 +1,16 @@
+{
+  "topic_quotas": {
+    "sports": 2,
+    "entertainment": 3,
+    "current_affairs": 3
+  },
+  "clue_difficulty": {
+    "sports": 0.53,
+    "entertainment": 0.49,
+    "current_affairs": 0.2
+  },
+  "max_article_only_words": 4,
+  "target_intersections": 2,
+  "min_len": 4,
+  "max_len": 8
+}

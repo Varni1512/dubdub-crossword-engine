@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-29",
+  "grid": [
+    "##P#DRAMA",
+    "##L#E###C",
+    "##ALBUM#T",
+    "##Y#U#U#I",
+    "#TEST#L#O",
+    "##R###L#N",
+    "######I##",
+    "#HOUSING#",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "PLAYER",
+      "clue": "_____ ratings from the second Test after South Africa's comprehensive win at Centurion Park set up a series decider in the new year.",
+      "topic": "sports",
+      "source": {
+        "title": "A collective top-order disappointment - SA-England player ratings",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/cjzxxk2y4gx7o?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "DRAMA",
+      "clue": "...the question facing viewers of a factually rickety new _____ about Ian Charleson, the Chariots of Fire star who played Hamlet...",
+      "topic": "entertainment",
+      "source": {
+        "title": "Elsinore’s invented reconciliation between Ian Charleson and Derek Jarman is an abuse of artistic licence",
+        "url": "https://www.theguardian.com/film/2026/dec/29/elsinore-biopics-derek-jarman-hiv",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "DEBUT",
+      "clue": "Jesse Eisenberg writing The _____ for Julianne Moore was 'dumb'",
+      "topic": "entertainment",
+      "source": {
+        "title": "Jesse Eisenberg writing The Debut for Julianne Moore was 'dumb'",
+        "url": "https://www.bbc.co.uk/news/videos/cqevve3vdex7o?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "ACTION",
+      "clue": "Man who sofa surfed for two years calls for housing _____",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Man who sofa surfed for two years calls for housing action",
+        "url": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "ALBUM",
+      "clue": "...of ALS, collaborating with leading musicians on a new _____ celebrating life and the city he loves.",
+      "topic": "entertainment",
+      "source": {
+        "title": "With Rebirth, former New Orleans Saint Steve Gleason celebrates life in the face of ALS",
+        "url": "https://www.npr.org/2026/12/21/nx-s1-6022274/new-orleans-steve-gleason-rebirth-album",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "MULLIN",
+      "clue": "The best year: There’s nothing so ex as an ex-MP, so standing down in 2010 was a gamble. My diaries saved me | Chris _____",
+      "topic": "current_affairs",
+      "source": {
+        "title": "The best year: There’s nothing so ex as an ex-MP, so standing down in 2010 was a gamble. My diaries saved me | Chris Mullin",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/29/best-year-mp-diaries-parliament-2010",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "TEST",
+      "clue": "England surrender to a chastening defeat in the second _____ after their top order is steamrollered by South Africa at Centurion Park.",
+      "topic": "sports",
+      "source": {
+        "title": "England crumble to huge defeat in second Test",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "HOUSING",
+      "clue": "Man who sofa surfed for two years calls for _____ action",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Man who sofa surfed for two years calls for housing action",
+        "url": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "TEST"
+        },
+        {
+          "word": "1D",
+          "guess": "PLAYER"
+        },
+        {
+          "word": "2D",
+          "guess": "DEBUT"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "DEBUT"
+        },
+        {
+          "word": "4A",
+          "guess": "ALBUM"
+        },
+        {
+          "word": "2A",
+          "guess": "DRAMA"
+        },
+        {
+          "word": "3D",
+          "guess": "ACTION"
+        },
+        {
+          "word": "5D",
+          "guess": "MULLIN"
+        },
+        {
+          "word": "7A",
+          "guess": "HOUSING"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "HOUSING"
+        },
+        {
+          "word": "5D",
+          "guess": "MULLIN"
+        },
+        {
+          "word": "3D",
+          "guess": "ACTION"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}
