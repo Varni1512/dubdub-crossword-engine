@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-29",
+  "grid": [
+    "M##STORY#",
+    "A###E#I##",
+    "R###S#C##",
+    "K#MATCH##",
+    "E##P##A##",
+    "THEATER##",
+    "###R##D##",
+    "GINTY####",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "MARKET",
+      "clue": "...icial intelligence as the technology upends the labour _____, the boss of Britain’s biggest recruitment company has said.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+        "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "STORY",
+      "clue": "...merged from dictatorship – and challenges the familiar _____ of the Movida Madrileña Strange things happen when a dictator di...",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Madrid, you’re boring me to death’: the gloriously strange soundtrack of Spain’s post-Franco underground",
+        "url": "https://www.theguardian.com/music/2026/dec/29/madrid-youre-boring-me-to-death-the-gloriously-strange-soundtrack-of-spains-post-franco-underground",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "TEST",
+      "clue": "England surrender to a chastening defeat in the second _____ after their top order is steamrollered by South Africa at Centurion Park.",
+      "topic": "sports",
+      "source": {
+        "title": "England crumble to huge defeat in second Test",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "RICHARD",
+      "clue": "Low-budget vagina! _____ E Grant’s gaffe! It’s the most jaw-dropping TV moments of 2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "Low-budget vagina! Richard E Grant’s gaffe! It’s the most jaw-dropping TV moments of 2026",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/best-shocking-tv-moments-2026",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "MATCH",
+      "clue": "Test _____ Special Podcast",
+      "topic": "sports",
+      "source": {
+        "title": "Test Match Special Podcast",
+        "url": "https://www.bbc.co.uk/sounds/play/p0pwk2h8?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "APART",
+      "clue": "What sets human consciousness _____ from AI? - video",
+      "topic": "current_affairs",
+      "source": {
+        "title": "What sets human consciousness apart from AI? - video",
+        "url": "https://www.theguardian.com/science/video/2026/dec/29/what-sets-human-consciousness-apart-from-ai-video",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "THEATER",
+      "clue": "...ble moment of patriotism On 23 January 1955, NBC Opera _____ presented Puccini’s Tosca .",
+      "topic": "entertainment",
+      "source": {
+        "title": "The spellbinding soprano who changed the world: Leontyne Price at 100",
+        "url": "https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "GINTY",
+      "clue": "In Ireland, we desperately need more homes. But we don’t need them dotted across the countryside | Cian _____",
+      "topic": "current_affairs",
+      "source": {
+        "title": "In Ireland, we desperately need more homes. But we don’t need them dotted across the countryside | Cian Ginty",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/29/ireland-build-rural-houses-housing-crisis-homes",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "TEST"
+        },
+        {
+          "word": "5A",
+          "guess": "MATCH"
+        },
+        {
+          "word": "4D",
+          "guess": "RICHARD"
+        },
+        {
+          "word": "6D",
+          "guess": "APART"
+        },
+        {
+          "word": "8A",
+          "guess": "GINTY"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "RICHARD"
+        },
+        {
+          "word": "7A",
+          "guess": "THEATER"
+        },
+        {
+          "word": "2A",
+          "guess": "STORY"
+        },
+        {
+          "word": "6D",
+          "guess": "APART"
+        },
+        {
+          "word": "5A",
+          "guess": "MATCH"
+        },
+        {
+          "word": "8A",
+          "guess": "GINTY"
+        },
+        {
+          "word": "3D",
+          "guess": "TEST"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MARKET"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "RICHARD"
+        },
+        {
+          "word": "5A",
+          "guess": "MATCH"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

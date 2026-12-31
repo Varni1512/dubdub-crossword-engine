@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "#########",
+    "###STAGE#",
+    "##P###O##",
+    "P#A#COACH",
+    "R#T#O#L##",
+    "I#E#M####",
+    "CONCERT##",
+    "E#T#D####",
+    "###SYDNEY"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "STAGE",
+      "clue": "Rowan Atkinson returns, Quentin Tarantino take to the _____ and Ewan McGregor meets Alan Cumming: theatre, dance and comedy in 2027",
+      "topic": "entertainment",
+      "source": {
+        "title": "Rowan Atkinson returns, Quentin Tarantino take to the stage and Ewan McGregor meets Alan Cumming: theatre, dance and comedy in 2027",
+        "url": "https://www.theguardian.com/stage/2026/dec/31/theatre-dance-and-comedy-in-2027",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "GOAL",
+      "clue": "can you identify these football moments from behind the _____? – quiz",
+      "topic": "sports",
+      "source": {
+        "title": "Back of the net: can you identify these football moments from behind the goal? – quiz",
+        "url": "https://www.theguardian.com/football/2026/dec/31/back-of-the-net-can-you-identify-these-football-moments-from-behind-the-goal-quiz",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "PATENT",
+      "clue": "‘Abusive _____ games’ to delay cheaper drugs cost NHS millions, makers of generics say",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Abusive patent games’ to delay cheaper drugs cost NHS millions, makers of generics say",
+        "url": "https://www.theguardian.com/society/2026/dec/31/patent-games-delay-cheaper-medicines-cost-nhs-millions",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "PRICE",
+      "clue": "FTSE 100 heads for 10% gain in 2026; Oil _____ jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live",
+      "topic": "current_affairs",
+      "source": {
+        "title": "FTSE 100 heads for 10% gain in 2026; Oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live",
+        "url": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 5,
+      "answer": "COACH",
+      "clue": "Nathan Lyon ‘in the plans’ to tour India as Australia _____ pleads for Smith to play on",
+      "topic": "sports",
+      "source": {
+        "title": "Nathan Lyon ‘in the plans’ to tour India as Australia coach pleads for Smith to play on",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/australia-test-squad-india-tour-nathan-lyon-smith-mcdonald",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "COMEDY",
+      "clue": "Rowan Atkinson returns, Quentin Tarantino take to the stage and Ewan McGregor meets Alan Cumming: theatre, dance and _____ in 2027",
+      "topic": "entertainment",
+      "source": {
+        "title": "Rowan Atkinson returns, Quentin Tarantino take to the stage and Ewan McGregor meets Alan Cumming: theatre, dance and comedy in 2027",
+        "url": "https://www.theguardian.com/stage/2026/dec/31/theatre-dance-and-comedy-in-2027",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "CONCERT",
+      "clue": "Nigerian singer surrenders to police after _____ no-show sparks deadly rampage",
+      "topic": "entertainment",
+      "source": {
+        "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
+        "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "SYDNEY",
+      "clue": "One million set to descend on _____ Harbour for New Year’s Eve fireworks",
+      "topic": "current_affairs",
+      "source": {
+        "title": "One million set to descend on Sydney Harbour for New Year’s Eve fireworks",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "COACH"
+        },
+        {
+          "word": "2D",
+          "guess": "GOAL"
+        },
+        {
+          "word": "1A",
+          "guess": "STAGE"
+        },
+        {
+          "word": "5D",
+          "guess": "COMEDY"
+        },
+        {
+          "word": "6A",
+          "guess": "CONCERT"
+        },
+        {
+          "word": "3D",
+          "guess": "PATENT"
+        },
+        {
+          "word": "4D",
+          "guess": "PRICE"
+        },
+        {
+          "word": "7A",
+          "guess": "SYDNEY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "COMEDY"
+        },
+        {
+          "word": "6A",
+          "guess": "CONCERT"
+        },
+        {
+          "word": "3D",
+          "guess": "PATENT"
+        },
+        {
+          "word": "4D",
+          "guess": "PRICE"
+        },
+        {
+          "word": "5A",
+          "guess": "COACH"
+        },
+        {
+          "word": "1A",
+          "guess": "STAGE"
+        },
+        {
+          "word": "2D",
+          "guess": "GOAL"
+        },
+        {
+          "word": "7A",
+          "guess": "SYDNEY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "PATENT"
+        },
+        {
+          "word": "6A",
+          "guess": "CONCERT"
+        },
+        {
+          "word": "4D",
+          "guess": "PRICE"
+        },
+        {
+          "word": "5D",
+          "guess": "COMEDY"
+        },
+        {
+          "word": "7A",
+          "guess": "SYDNEY"
+        },
+        {
+          "word": "5A",
+          "guess": "COACH"
+        },
+        {
+          "word": "2D",
+          "guess": "GOAL"
+        },
+        {
+          "word": "1A",
+          "guess": "STAGE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

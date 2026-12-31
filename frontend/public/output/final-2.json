@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-30",
+  "grid": [
+    "#OWNER###",
+    "#S#######",
+    "#CHINA###",
+    "#A####D##",
+    "PREMIERE#",
+    "O##A##A##",
+    "W##TEAM##",
+    "E##C##A##",
+    "R##H#####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "OWNER",
+      "clue": "Snapchat _____ settles child privacy lawsuit for up to $500m and agrees to add safety features",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Snapchat owner settles child privacy lawsuit for up to $500m and agrees to add safety features",
+        "url": "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "OSCAR",
+      "clue": "Her search for the son she was forced to give up for adoption inspired the _____-nominated film Philomena and lead to real-world change.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+        "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "CHINA",
+      "clue": "Dune: Part Three gets _____ release despite row over Dalai Lama remarks",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
+        "url": "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "DRAMA",
+      "clue": "Growing up in Brussels, she dreamed of being an actor, but at _____ school self-doubt crept in.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I like taking risks. I’m not scared at all’: Virginie Efira on sex scenes, insecurity and learning Japanese",
+        "url": "https://www.theguardian.com/film/2026/dec/30/i-like-taking-risks-im-not-scared-at-all-virginie-efira-on-sex-scenes-insecurity-and-learning-japanese",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "PREMIERE",
+      "clue": "New Dune film to be released in China despite cancellation of _____",
+      "topic": "entertainment",
+      "source": {
+        "title": "New Dune film to be released in China despite cancellation of premiere",
+        "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "POWER",
+      "clue": "Yemen’s Houthis claim attacks on Saudi ports, airport and _____ station",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
+        "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "MATCH",
+      "clue": "how the BBC’s gamechanger bred an audience of armchair fans",
+      "topic": "sports",
+      "source": {
+        "title": "The birth of Match of the Day: how the BBC’s gamechanger bred an audience of armchair fans",
+        "url": "https://www.theguardian.com/football/2026/dec/30/match-of-the-day-extract-football-look-away-now",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "TEAM",
+      "clue": "Man Utd starting to play like a Pochettino _____",
+      "topic": "sports",
+      "source": {
+        "title": "Man Utd starting to play like a Pochettino team - Hart",
+        "url": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "TEAM"
+        },
+        {
+          "word": "5D",
+          "guess": "MATCH"
+        },
+        {
+          "word": "4A",
+          "guess": "PREMIERE"
+        },
+        {
+          "word": "4D",
+          "guess": "POWER"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "OSCAR"
+        },
+        {
+          "word": "4A",
+          "guess": "PREMIERE"
+        },
+        {
+          "word": "3D",
+          "guess": "DRAMA"
+        },
+        {
+          "word": "1A",
+          "guess": "OWNER"
+        },
+        {
+          "word": "2A",
+          "guess": "CHINA"
+        },
+        {
+          "word": "4D",
+          "guess": "POWER"
+        },
+        {
+          "word": "6A",
+          "guess": "TEAM"
+        },
+        {
+          "word": "5D",
+          "guess": "MATCH"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "POWER"
+        },
+        {
+          "word": "4A",
+          "guess": "PREMIERE"
+        },
+        {
+          "word": "5D",
+          "guess": "MATCH"
+        },
+        {
+          "word": "6A",
+          "guess": "TEAM"
+        },
+        {
+          "word": "2A",
+          "guess": "CHINA"
+        },
+        {
+          "word": "1A",
+          "guess": "OWNER"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}
