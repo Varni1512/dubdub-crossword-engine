@@ -1,4 +1,3 @@
-"""Wrapper around the official check_puzzle.py validator."""
 from __future__ import annotations
 
 import sys

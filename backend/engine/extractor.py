@@ -1,18 +1,3 @@
-"""Extract crossword candidates (answer, clues, topic, source) from news articles.
-
-Each candidate supports three clue tiers controlled by the creator's learned
-clue_difficulty[topic] parameter:
-  - easy   (accessible): clue closely mirrors the headline with a masked blank
-                         and a brief context hint (solvable from headline only).
-  - medium (balanced):   clue uses the article summary/context with the answer
-                         masked, plus topic/role framing.
-  - hard   (challenging): clue leans on deeper body-text detail or indirect
-                          definition, making headline-only solving noticeably harder.
-
-Also tracks `in_headline`: True if the answer appears directly in the headline,
-False if it comes only from the article summary/body (which creates a natural,
-realistic information asymmetry between on-topic and off-topic personas).
-"""
 from __future__ import annotations
 
 import re

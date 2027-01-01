@@ -1,17 +1,3 @@
-"""Self-improving CreatorAgent that turns one day's news into a crossword.
-
-Starts with an intentionally imbalanced Round 1 policy and updates its own
-parameters after each round using ONLY how the three personas played:
-  - words_solved (target: 5 or 6 of 8 per persona)
-  - gave_up flag
-  - per-topic solve rates & consecutive miss streaks
-
-Learnable policy parameters (saved to JSON after every round):
-  - topic_quotas          : target count of sports / entertainment / current_affairs words (sum=8)
-  - clue_difficulty       : per-topic float in [0.0, 1.0] selecting easy / medium / hard clue tier
-  - max_article_only_words: cap on words whose answer is missing from the headline
-  - target_intersections  : preferred minimum crossing count per word (1 or 2)
-"""
 from __future__ import annotations
 
 import copy

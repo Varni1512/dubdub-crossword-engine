@@ -1,9 +1,3 @@
-"""Fetch and cache real dated news articles from public RSS feeds.
-
-Uses BBC News, The Guardian, and NPR RSS feeds (standard library only).
-Caches articles by UTC published_date under data/news_cache/YYYY-MM-DD.json
-so repeated runs are fast, deterministic, and offline-friendly once fetched.
-"""
 from __future__ import annotations
 
 import html

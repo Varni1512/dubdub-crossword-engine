@@ -1,11 +1,3 @@
-"""Lightweight static server for the built React frontend (optional).
-
-For development with hot reload, run inside frontend/:
-    npm install && npm run dev
-
-To serve the production build (after `npm run build`):
-    python3 backend/server.py
-"""
 from __future__ import annotations
 
 import functools

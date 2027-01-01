@@ -1,22 +1,3 @@
-"""Single-command runner for the Self-Improving News Crossword Engine.
-
-Usage:
-    python3 run.py            # uses cached news (fetches once if cache is empty)
-    python3 run.py --refresh  # force re-fetch RSS feeds before running
-
-What it does automatically (zero manual intervention between rounds):
-1. Loads 8 distinct days of real news (5 training days + 3 unseen final days
-   ending on the day before today, e.g. 2026-12-30).
-2. Runs 5 self-improvement rounds:
-     - Creator generates puzzle from that day's news using its current policy.
-     - Stateless PlayerAgent plays the puzzle as all 3 personas independently.
-     - Official check_puzzle.py validates the puzzle.
-     - Creator reads the play logs, diagnoses errors, and updates its own policy.
-3. Saves the learned policy and runs it untouched on 3 unseen days:
-     output/final-1.json, output/final-2.json, output/final-3.json
-4. Writes output/improvement_log.json with per-round solves, policy diffs,
-   and final unseen evaluation results.
-"""
 from __future__ import annotations
 
 import argparse

@@ -1,14 +1,3 @@
-"""Construct valid 9x9 connected crosswords with exactly 8 words.
-
-Guarantees:
-- Grid is 9 strings of 9 chars, A-Z or '#'.
-- Exactly 8 unique words, all 4-connected.
-- No accidental side-by-side letter runs (every maximal horizontal/vertical run
-  of length >= 2 is one of the 8 listed words).
-- Standard crossword numbering matching check_puzzle.py verbatim.
-- Respects creator policy preferences (topic_quotas, target_intersections,
-  max_article_only_words, length range).
-"""
 from __future__ import annotations
 
 import random

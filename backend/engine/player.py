@@ -1,30 +1,3 @@
-"""Stateless persona PlayerAgent for the dubdub crossword engine.
-
-Strictly enforces assignment rules:
-- Three fixed personas:
-    sports_fan          : full article on sports, headline only elsewhere, gives up after 3 misses in a row
-    entertainment_fan   : full article on entertainment, headline only elsewhere, gives up after 4 misses in a row
-    current_affairs_fan : full article on current_affairs, headline only elsewhere, gives up after 6 misses in a row
-- Zero memory between puzzles.
-- Never changes or adapts.
-- Never sees the answers or hidden clue-tier metadata.
-
-How solving works (no cheating):
-- On each turn, the persona inspects every unsolved word using ONLY:
-    - the clue text
-    - the word length and currently revealed crossing letters from its own correct guesses
-    - the headline (always)
-    - the full article text (ONLY if word["topic"] == persona's domain)
-- It extracts candidate words matching the length and crossing-letter pattern from
-  its allowed evidence text.
-- It scores each candidate using n-gram / context-token overlap around the blank
-  ('_____'), length/pattern specificity, and number of known crossing letters.
-- It attempts the highest-confidence unsolved word next (like a real player doing
-  their easiest clues first, starting in their domain).
-- If its best candidate fails to clear the persona's confidence bar, it submits
-  guess="" (counts as a miss). If it submits a wrong word, that also counts as a miss.
-- Stops immediately when consecutive misses == LIMIT[persona].
-"""
 from __future__ import annotations
 
 import math
