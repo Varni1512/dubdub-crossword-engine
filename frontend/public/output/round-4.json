@@ -2,42 +2,42 @@
   "puzzle_id": "round-4",
   "news_date": "2026-12-27",
   "grid": [
-    "BORDER###",
-    "####A####",
-    "####S#F##",
-    "#CAPTURE#",
-    "###L##E#C",
-    "#SEASON#O",
-    "###Y##C#U",
-    "##HEATHER",
-    "###R####T"
+    "#####C###",
+    "##MOVIE##",
+    "P####N###",
+    "LEAGUE#R#",
+    "A####M#O#",
+    "Y###NAVY#",
+    "E######A#",
+    "RAIL#POLL",
+    "#########"
   ],
   "words": [
     {
-      "id": "1A",
-      "direction": "across",
+      "id": "1D",
+      "direction": "down",
       "row": 1,
-      "col": 1,
-      "answer": "BORDER",
-      "clue": "'No basis' for _____ poll, reiterate UK officials, as Irish deputy PM says planning continues",
-      "topic": "current_affairs",
+      "col": 6,
+      "answer": "CINEMA",
+      "clue": "Bollywood fight scene cut after nationalist backlash over goddess‑costumed women",
+      "topic": "entertainment",
       "source": {
-        "title": "'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues",
-        "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss",
+        "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
+        "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
         "published_date": "2026-12-27"
       }
     },
     {
-      "id": "2D",
-      "direction": "down",
-      "row": 1,
-      "col": 5,
-      "answer": "EAST",
-      "clue": "The former Doctor Who star loves _____ 17 and fully commits to singing Rhianna at karaoke, but which 90...",
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "MOVIE",
+      "clue": "Discovering old films feels fresh, NPR experts explain why classics matter",
       "topic": "entertainment",
       "source": {
-        "title": "‘There’s nothing wrong with jazz – I’m just not clever enough to understand it’: Jodie Whittaker’s honest playlist",
-        "url": "https://www.theguardian.com/music/2026/dec/27/jodie-whittaker-honest-playlist-kylie-minogue-alanis-morissette-rihanna",
+        "title": "The joys of discovering a movie that's 'new' to you even if it came out years ago",
+        "url": "https://www.npr.org/2026/12/27/nx-s1-6062518/the-joys-of-discovering-a-movie-thats-new-to-you-even-if-it-came-out-years-ago",
         "published_date": "2026-12-27"
       }
     },
@@ -45,37 +45,9 @@
       "id": "3D",
       "direction": "down",
       "row": 3,
-      "col": 7,
-      "answer": "FRENCH",
-      "clue": "At least 21 die in Cameroon stadium crush before show by _____ rapper Tiakola",
-      "topic": "entertainment",
-      "source": {
-        "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
-        "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
-        "published_date": "2026-12-27"
-      }
-    },
-    {
-      "id": "4A",
-      "direction": "across",
-      "row": 4,
-      "col": 2,
-      "answer": "CAPTURE",
-      "clue": "Haunted by images of Vietnamese people as corpses, Ocean Vuong wanted to _____ the vibrant living",
-      "topic": "entertainment",
-      "source": {
-        "title": "Haunted by images of Vietnamese people as corpses, Ocean Vuong wanted to capture the vibrant living",
-        "url": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/28/haunted-by-images-of-death-ocean-vuong-captured-life",
-        "published_date": "2026-12-27"
-      }
-    },
-    {
-      "id": "5D",
-      "direction": "down",
-      "row": 4,
-      "col": 4,
+      "col": 1,
       "answer": "PLAYER",
-      "clue": "The basketball _____ who has a whole tribe watching him",
+      "clue": "Basketball star seeks to inspire Native Americans to reach elite levels",
       "topic": "sports",
       "source": {
         "title": "The basketball player who has a whole tribe watching him",
@@ -84,30 +56,58 @@
       }
     },
     {
-      "id": "6D",
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "LEAGUE",
+      "clue": "Five under‑the‑radar WSL players BBC highlights for 2027",
+      "topic": "sports",
+      "source": {
+        "title": "Five WSL players we should all know about for 2027",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5D",
       "direction": "down",
-      "row": 5,
-      "col": 9,
-      "answer": "COURT",
-      "clue": "Record rush to _____ before no-fault evictions ended",
+      "row": 4,
+      "col": 8,
+      "answer": "ROYAL",
+      "clue": "Investigation launched after _____ Navy warship HMS Glasgow took on water",
       "topic": "current_affairs",
       "source": {
-        "title": "Record rush to court before no-fault evictions ended",
-        "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
+        "title": "Investigation launched after Royal Navy warship HMS Glasgow took on water",
+        "url": "https://www.bbc.co.uk/news/articles/cvrllk3l9598o?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "NAVY",
+      "clue": "Investigation launched after Royal _____ warship HMS Glasgow took on water",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Investigation launched after Royal Navy warship HMS Glasgow took on water",
+        "url": "https://www.bbc.co.uk/news/articles/cvrllk3l9598o?at_medium=RSS&at_campaign=rss",
         "published_date": "2026-12-27"
       }
     },
     {
       "id": "7A",
       "direction": "across",
-      "row": 6,
-      "col": 2,
-      "answer": "SEASON",
-      "clue": "...an sheets, Sunday being their first such instance this _____.",
-      "topic": "sports",
+      "row": 8,
+      "col": 1,
+      "answer": "RAIL",
+      "clue": "_____ authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+      "topic": "current_affairs",
       "source": {
-        "title": "Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin",
-        "url": "https://www.theguardian.com/football/2026/dec/27/freedom-and-desire-pochettino-instills-new-belief-in-manchester-united-attack",
+        "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+        "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
         "published_date": "2026-12-27"
       }
     },
@@ -115,13 +115,13 @@
       "id": "8A",
       "direction": "across",
       "row": 8,
-      "col": 3,
-      "answer": "HEATHER",
-      "clue": "Five reasons to be cheerful about a UK economy defying the pessimists | _____ Stewart",
+      "col": 6,
+      "answer": "POLL",
+      "clue": "'No basis' for border _____, reiterate UK officials, as Irish deputy PM says planning continues",
       "topic": "current_affairs",
       "source": {
-        "title": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
-        "url": "https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists",
+        "title": "'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues",
+        "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss",
         "published_date": "2026-12-27"
       }
     }
@@ -131,118 +131,98 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "5D",
-          "guess": "PLAYER"
+          "word": "1D",
+          "guess": ""
         },
         {
-          "word": "7A",
-          "guess": "SEASON"
+          "word": "2A",
+          "guess": "FILMS"
         },
         {
           "word": "3D",
-          "guess": "FRENCH"
-        },
-        {
-          "word": "4A",
-          "guess": "CAPTURE"
-        },
-        {
-          "word": "8A",
-          "guess": "HEATHER"
-        },
-        {
-          "word": "6D",
-          "guess": "COURT"
-        },
-        {
-          "word": "1A",
-          "guess": ""
-        },
-        {
-          "word": "2D",
           "guess": ""
         }
       ],
-      "gave_up": false,
-      "words_solved": 6
+      "gave_up": true,
+      "words_solved": 0
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "3D",
-          "guess": "FRENCH"
-        },
-        {
-          "word": "4A",
-          "guess": "CAPTURE"
-        },
-        {
-          "word": "2D",
-          "guess": "EAST"
-        },
-        {
-          "word": "1A",
-          "guess": "BORDER"
-        },
-        {
-          "word": "8A",
-          "guess": "HEATHER"
+          "word": "6A",
+          "guess": "NAVY"
         },
         {
           "word": "5D",
-          "guess": "PLAYER"
-        },
-        {
-          "word": "6D",
-          "guess": "COURT"
+          "guess": "ROYAL"
         },
         {
           "word": "7A",
+          "guess": "RAIL"
+        },
+        {
+          "word": "8A",
+          "guess": "POLL"
+        },
+        {
+          "word": "2A",
+          "guess": "MOVIE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 7
+      "words_solved": 5
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "BORDER"
+          "word": "1D",
+          "guess": ""
         },
         {
-          "word": "6D",
-          "guess": "COURT"
-        },
-        {
-          "word": "8A",
-          "guess": "HEATHER"
+          "word": "2A",
+          "guess": "CLASS"
         },
         {
           "word": "3D",
-          "guess": "FRENCH"
+          "guess": "LEBRON"
         },
         {
           "word": "4A",
-          "guess": "CAPTURE"
+          "guess": ""
         },
         {
           "word": "5D",
-          "guess": "PLAYER"
+          "guess": "ROYAL"
         },
         {
-          "word": "2D",
+          "word": "6A",
           "guess": ""
         },
         {
           "word": "7A",
-          "guess": ""
+          "guess": "RAIL"
+        },
+        {
+          "word": "8A",
+          "guess": "POLL"
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 3
     }
   ]
 }

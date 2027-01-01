@@ -3,7 +3,7 @@ import { formatPuzzleId } from "../utils/crossword.js";
 const TRAINING_IDS = ["round-1", "round-2", "round-3", "round-4", "round-5"];
 const FINAL_IDS = ["final-1", "final-2", "final-3"];
 
-export default function Header({ log, puzzles, activeId, onSelectPuzzle }) {
+export default function Header({ log, puzzles, activeId, dataSource, onSelectPuzzle }) {
   const renderGroup = (label, ids, extraClass = "") => (
     <>
       <span
@@ -45,7 +45,9 @@ export default function Header({ log, puzzles, activeId, onSelectPuzzle }) {
           {log && (
             <div className="text-xs text-slate-500">
               5 training rounds + 3 unseen final days · Last date:{" "}
-              {log.final_dates.slice(-1)[0]}
+              {log.final_dates.slice(-1)[0]} ·{" "}
+              {dataSource === "api" ? "Live API" : "Snapshot"}
+              {log.ai_mode ? ` · ${log.ai_mode}` : ""}
             </div>
           )}
         </div>

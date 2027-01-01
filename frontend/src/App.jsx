@@ -8,7 +8,7 @@ import { useCrosswordData } from "./hooks/useCrosswordData.js";
 import { wordCells } from "./utils/crossword.js";
 
 export default function App() {
-  const { log, puzzles, error } = useCrosswordData();
+  const { log, puzzles, error, dataSource } = useCrosswordData();
   const [activeId, setActiveId] = useState("final-3");
   const [mode, setMode] = useState("play");
   const [selectedWordId, setSelectedWordId] = useState(null);
@@ -87,6 +87,7 @@ export default function App() {
         log={log}
         puzzles={puzzles}
         activeId={activeId}
+        dataSource={dataSource}
         onSelectPuzzle={handleSelectPuzzle}
       />
 

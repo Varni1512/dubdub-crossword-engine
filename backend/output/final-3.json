@@ -2,28 +2,28 @@
   "puzzle_id": "final-3",
   "news_date": "2026-12-31",
   "grid": [
-    "#########",
-    "###STAGE#",
-    "##P###O##",
-    "P#A#COACH",
-    "R#T#O#L##",
-    "I#E#M####",
-    "CONCERT##",
-    "E#T#D####",
-    "###SYDNEY"
+    "########S",
+    "R#######A",
+    "U#M##C##L",
+    "STAR#ROSE",
+    "S#T##I##S",
+    "I#COACH##",
+    "A#H##K###",
+    "#####E###",
+    "#THEATRE#"
   ],
   "words": [
     {
-      "id": "1A",
-      "direction": "across",
-      "row": 2,
-      "col": 4,
-      "answer": "STAGE",
-      "clue": "Rowan Atkinson returns, Quentin Tarantino take to the _____ and Ewan McGregor meets Alan Cumming: theatre, dance and comedy in 2027",
-      "topic": "entertainment",
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "SALES",
+      "clue": "Trump signs bill banning Chinese car _____ in US until at least 2042",
+      "topic": "current_affairs",
       "source": {
-        "title": "Rowan Atkinson returns, Quentin Tarantino take to the stage and Ewan McGregor meets Alan Cumming: theatre, dance and comedy in 2027",
-        "url": "https://www.theguardian.com/stage/2026/dec/31/theatre-dance-and-comedy-in-2027",
+        "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+        "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
         "published_date": "2026-12-31"
       }
     },
@@ -31,13 +31,13 @@
       "id": "2D",
       "direction": "down",
       "row": 2,
-      "col": 7,
-      "answer": "GOAL",
-      "clue": "can you identify these football moments from behind the _____? – quiz",
-      "topic": "sports",
+      "col": 1,
+      "answer": "RUSSIA",
+      "clue": "how the _____-Ukraine war is interfering with scientific work at sea",
+      "topic": "current_affairs",
       "source": {
-        "title": "Back of the net: can you identify these football moments from behind the goal? – quiz",
-        "url": "https://www.theguardian.com/football/2026/dec/31/back-of-the-net-can-you-identify-these-football-moments-from-behind-the-goal-quiz",
+        "title": "Blocked GPS, arrests and cancelled dives: how the Russia-Ukraine war is interfering with scientific work at sea",
+        "url": "https://www.theguardian.com/environment/2026/dec/31/russia-scientists-baltic-sea-chemical-munitions-gps-interference",
         "published_date": "2026-12-31"
       }
     },
@@ -46,26 +46,26 @@
       "direction": "down",
       "row": 3,
       "col": 3,
-      "answer": "PATENT",
-      "clue": "‘Abusive _____ games’ to delay cheaper drugs cost NHS millions, makers of generics say",
-      "topic": "current_affairs",
+      "answer": "MATCH",
+      "clue": "...eat at Arsenal on 2 December, the Premier League's Key _____ Incidents Panel rules.",
+      "topic": "sports",
       "source": {
-        "title": "‘Abusive patent games’ to delay cheaper drugs cost NHS millions, makers of generics say",
-        "url": "https://www.theguardian.com/society/2026/dec/31/patent-games-delay-cheaper-medicines-cost-nhs-millions",
+        "title": "Maguire penalty award at Arsenal was incorrect - panel",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo?at_medium=RSS&at_campaign=rss",
         "published_date": "2026-12-31"
       }
     },
     {
       "id": "4D",
       "direction": "down",
-      "row": 4,
-      "col": 1,
-      "answer": "PRICE",
-      "clue": "FTSE 100 heads for 10% gain in 2026; Oil _____ jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live",
-      "topic": "current_affairs",
+      "row": 3,
+      "col": 6,
+      "answer": "CRICKET",
+      "clue": "..., 2023 , 2024 and 2025 This article is from The 99.94 _____ Blog",
+      "topic": "sports",
       "source": {
-        "title": "FTSE 100 heads for 10% gain in 2026; Oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live",
-        "url": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
+        "title": "Three memories of cricket in 2026: Robinson’s roll, Razaullah’s smile and relentless heat",
+        "url": "https://www.theguardian.com/sport/99-94-cricket-blog/2026/dec/31/memories-cricket-2026-robinson-razaullah-relentess-heat",
         "published_date": "2026-12-31"
       }
     },
@@ -73,7 +73,35 @@
       "id": "5A",
       "direction": "across",
       "row": 4,
-      "col": 5,
+      "col": 1,
+      "answer": "STAR",
+      "clue": "D’Leesa, the ‘soft sapphic soul’ _____ breaking out of her bedroom",
+      "topic": "entertainment",
+      "source": {
+        "title": "The musicians you need to know in 2027: D’Leesa, the ‘soft sapphic soul’ star breaking out of her bedroom",
+        "url": "https://www.theguardian.com/culture/2026/dec/31/the-musicians-you-need-to-know-in-2027-dleesa",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 6,
+      "answer": "ROSE",
+      "clue": "California's _____ Parade postponed for first time ever over relentless storm",
+      "topic": "current_affairs",
+      "source": {
+        "title": "California's Rose Parade postponed for first time ever over relentless storm",
+        "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
       "answer": "COACH",
       "clue": "Nathan Lyon ‘in the plans’ to tour India as Australia _____ pleads for Smith to play on",
       "topic": "sports",
@@ -84,44 +112,16 @@
       }
     },
     {
-      "id": "5D",
-      "direction": "down",
-      "row": 4,
-      "col": 5,
-      "answer": "COMEDY",
-      "clue": "Rowan Atkinson returns, Quentin Tarantino take to the stage and Ewan McGregor meets Alan Cumming: theatre, dance and _____ in 2027",
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "THEATRE",
+      "clue": "_____, dance and comedy in 2027",
       "topic": "entertainment",
       "source": {
         "title": "Rowan Atkinson returns, Quentin Tarantino take to the stage and Ewan McGregor meets Alan Cumming: theatre, dance and comedy in 2027",
         "url": "https://www.theguardian.com/stage/2026/dec/31/theatre-dance-and-comedy-in-2027",
-        "published_date": "2026-12-31"
-      }
-    },
-    {
-      "id": "6A",
-      "direction": "across",
-      "row": 7,
-      "col": 1,
-      "answer": "CONCERT",
-      "clue": "Nigerian singer surrenders to police after _____ no-show sparks deadly rampage",
-      "topic": "entertainment",
-      "source": {
-        "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
-        "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-        "published_date": "2026-12-31"
-      }
-    },
-    {
-      "id": "7A",
-      "direction": "across",
-      "row": 9,
-      "col": 4,
-      "answer": "SYDNEY",
-      "clue": "One million set to descend on _____ Harbour for New Year’s Eve fireworks",
-      "topic": "current_affairs",
-      "source": {
-        "title": "One million set to descend on Sydney Harbour for New Year’s Eve fireworks",
-        "url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
         "published_date": "2026-12-31"
       }
     }
@@ -131,118 +131,102 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "5A",
+          "word": "7A",
           "guess": "COACH"
         },
         {
-          "word": "2D",
-          "guess": "GOAL"
-        },
-        {
-          "word": "1A",
-          "guess": "STAGE"
-        },
-        {
-          "word": "5D",
-          "guess": "COMEDY"
-        },
-        {
-          "word": "6A",
-          "guess": "CONCERT"
-        },
-        {
           "word": "3D",
-          "guess": "PATENT"
+          "guess": "MATCH"
         },
         {
           "word": "4D",
-          "guess": "PRICE"
+          "guess": "CRICKET"
         },
         {
-          "word": "7A",
-          "guess": "SYDNEY"
+          "word": "6A",
+          "guess": "ROSE"
+        },
+        {
+          "word": "1D",
+          "guess": "SALES"
+        },
+        {
+          "word": "5A",
+          "guess": "STAR"
+        },
+        {
+          "word": "2D",
+          "guess": "RUSSIA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 8
+      "words_solved": 7
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "5D",
-          "guess": "COMEDY"
-        },
-        {
-          "word": "6A",
-          "guess": "CONCERT"
-        },
-        {
-          "word": "3D",
-          "guess": "PATENT"
-        },
-        {
-          "word": "4D",
-          "guess": "PRICE"
+          "word": "2D",
+          "guess": ""
         },
         {
           "word": "5A",
-          "guess": "COACH"
+          "guess": ""
         },
         {
-          "word": "1A",
-          "guess": "STAGE"
-        },
-        {
-          "word": "2D",
-          "guess": "GOAL"
+          "word": "6A",
+          "guess": ""
         },
         {
           "word": "7A",
-          "guess": "SYDNEY"
+          "guess": ""
         }
       ],
-      "gave_up": false,
-      "words_solved": 8
+      "gave_up": true,
+      "words_solved": 0
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "3D",
-          "guess": "PATENT"
-        },
-        {
           "word": "6A",
-          "guess": "CONCERT"
+          "guess": "ROSE"
         },
         {
-          "word": "4D",
-          "guess": "PRICE"
-        },
-        {
-          "word": "5D",
-          "guess": "COMEDY"
-        },
-        {
-          "word": "7A",
-          "guess": "SYDNEY"
-        },
-        {
-          "word": "5A",
-          "guess": "COACH"
+          "word": "1D",
+          "guess": "SALES"
         },
         {
           "word": "2D",
-          "guess": "GOAL"
+          "guess": "RUSSIA"
         },
         {
-          "word": "1A",
-          "guess": "STAGE"
+          "word": "5A",
+          "guess": "STAR"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 8
+      "words_solved": 4
     }
   ]
 }

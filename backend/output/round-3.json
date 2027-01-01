@@ -2,49 +2,49 @@
   "puzzle_id": "round-3",
   "news_date": "2026-12-26",
   "grid": [
-    "########C",
-    "########A",
-    "######M#S",
-    "#L###TEST",
-    "#E#R##X##",
-    "#A#IDRIS#",
-    "#G#V##C##",
-    "#U#EUROPE",
-    "KEIR#####"
+    "PORTER###",
+    "###R#####",
+    "#LEAGUE##",
+    "###D##C##",
+    "##SEASON#",
+    "##O###N##",
+    "##N##JOHN",
+    "##G###M##",
+    "MUSIC#Y##"
   ],
   "words": [
     {
-      "id": "1D",
-      "direction": "down",
+      "id": "1A",
+      "direction": "across",
       "row": 1,
-      "col": 9,
-      "answer": "CAST",
-      "clue": "Dogs bark and voices chatter throughout, while a softly padded melody curls around them, lending the scene a wistful _____.",
-      "topic": "entertainment",
+      "col": 1,
+      "answer": "PORTER",
+      "clue": "Tech skeptic’s name in a headline about AI mistrust",
+      "topic": "current_affairs",
       "source": {
-        "title": "The best songs of 2026 … you might not have heard",
-        "url": "https://www.theguardian.com/culture/2026/dec/26/best-songs-2026-you-might-not-have-heard",
+        "title": "AI is everywhere. Why aren’t more businesses embracing it? | Eduardo Porter",
+        "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
         "published_date": "2026-12-26"
       }
     },
     {
       "id": "2D",
       "direction": "down",
-      "row": 3,
-      "col": 7,
-      "answer": "MEXICO",
-      "clue": "...gue game is never going to match the operatic drama of _____ v England in the Azteca or Argentina v Egypt in Atlanta .",
-      "topic": "sports",
+      "row": 1,
+      "col": 4,
+      "answer": "TRADE",
+      "clue": "Word for illicit market that hurts Britain’s finances",
+      "topic": "current_affairs",
       "source": {
-        "title": "Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson",
-        "url": "https://www.theguardian.com/football/2026/dec/26/premier-league-tighter-than-ever-pep-guardiola-football",
+        "title": "Drugs are a drain on Britain’s economy. Politicians must tackle the issue head on",
+        "url": "https://www.theguardian.com/business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan",
         "published_date": "2026-12-26"
       }
     },
     {
-      "id": "3D",
-      "direction": "down",
-      "row": 4,
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
       "col": 2,
       "answer": "LEAGUE",
       "clue": "...reasingly persistent gripe that no side in the Premier _____ is playing especially well.",
@@ -56,16 +56,30 @@
       }
     },
     {
-      "id": "4A",
-      "direction": "across",
-      "row": 4,
-      "col": 6,
-      "answer": "TEST",
-      "clue": "England bowling coach Eric Simons looks back on the first day of the _____ at Centurion.",
-      "topic": "sports",
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "ECONOMY",
+      "clue": "Seven‑letter term for Britain’s economic health mentioned amid drug crisis",
+      "topic": "current_affairs",
       "source": {
-        "title": "Test Match Special Podcast",
-        "url": "https://www.bbc.co.uk/sounds/play/p0pw73fy?at_medium=RSS&at_campaign=rss",
+        "title": "Drugs are a drain on Britain’s economy. Politicians must tackle the issue head on",
+        "url": "https://www.theguardian.com/business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "SEASON",
+      "clue": "Six‑letter word for a yearly TV segment in a detective show review",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Lowdown review – can someone please shower Ethan Hawke with all the awards?",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-lowdown-review-can-someone-please-shower-ethan-hawke-with-all-the-awards",
         "published_date": "2026-12-26"
       }
     },
@@ -73,55 +87,41 @@
       "id": "5D",
       "direction": "down",
       "row": 5,
-      "col": 4,
-      "answer": "RIVER",
-      "clue": "The government said it will fund a new two-mile walk along the _____ Brent that will connect parks.",
-      "topic": "current_affairs",
+      "col": 3,
+      "answer": "SONGS",
+      "clue": "Five‑letter plural for musical pieces highlighted in 2026 roundup",
+      "topic": "entertainment",
       "source": {
-        "title": "New national walking routes to be created alongside rivers in England",
-        "url": "https://www.bbc.co.uk/news/articles/cqvggxd45rkeo?at_medium=RSS&at_campaign=rss",
+        "title": "The best songs of 2026 … you might not have heard",
+        "url": "https://www.theguardian.com/culture/2026/dec/26/best-songs-2026-you-might-not-have-heard",
         "published_date": "2026-12-26"
       }
     },
     {
       "id": "6A",
       "direction": "across",
-      "row": 6,
-      "col": 4,
-      "answer": "IDRIS",
-      "clue": "It’s presented by _____ Elba – whose career was essentially enabled by a Trust grant he...",
-      "topic": "entertainment",
+      "row": 7,
+      "col": 6,
+      "answer": "JOHN",
+      "clue": "Four‑letter name of a columnist discussing politics awards",
+      "topic": "current_affairs",
       "source": {
-        "title": "The Trust review – longtime friends Idris Elba and King Charles have brilliant chemistry",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-trust-review-netflix-idris-elba-king-charles-brilliant-chemistry",
+        "title": "Flounce of the year? Keir – it’s our 2026 alternative politics awards | John Crace",
+        "url": "https://www.theguardian.com/politics/2026/dec/26/john-crace-2026-alternative-politics-awards",
         "published_date": "2026-12-26"
       }
     },
     {
       "id": "7A",
       "direction": "across",
-      "row": 8,
-      "col": 4,
-      "answer": "EUROPE",
-      "clue": "‘Darkest accessible skies in _____’: astronomers back reserve in Scottish Highlands",
-      "topic": "current_affairs",
-      "source": {
-        "title": "‘Darkest accessible skies in Europe’: astronomers back reserve in Scottish Highlands",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/26/astronomers-stargazers-dark-sky-reserve-scottish-highlands",
-        "published_date": "2026-12-26"
-      }
-    },
-    {
-      "id": "8A",
-      "direction": "across",
       "row": 9,
       "col": 1,
-      "answer": "KEIR",
-      "clue": "Flounce of the year? _____ – it’s our 2026 alternative politics awards | John Crace",
-      "topic": "current_affairs",
+      "answer": "MUSIC",
+      "clue": "Five‑letter word for the art form in a documentary about Elba and the King",
+      "topic": "entertainment",
       "source": {
-        "title": "Flounce of the year? Keir – it’s our 2026 alternative politics awards | John Crace",
-        "url": "https://www.theguardian.com/politics/2026/dec/26/john-crace-2026-alternative-politics-awards",
+        "title": "The Trust review – longtime friends Idris Elba and King Charles have brilliant chemistry",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-trust-review-netflix-idris-elba-king-charles-brilliant-chemistry",
         "published_date": "2026-12-26"
       }
     }
@@ -131,110 +131,118 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "4A",
-          "guess": "TEST"
+          "word": "1A",
+          "guess": "MORGAN"
         },
         {
           "word": "2D",
-          "guess": "MEXICO"
+          "guess": "DRUGS"
         },
         {
-          "word": "7A",
-          "guess": "EUROPE"
-        },
-        {
-          "word": "3D",
+          "word": "3A",
           "guess": "LEAGUE"
         },
         {
-          "word": "8A",
-          "guess": "KEIR"
-        },
-        {
-          "word": "6A",
+          "word": "4D",
           "guess": ""
         },
         {
-          "word": "1D",
-          "guess": ""
+          "word": "5A",
+          "guess": "SEASON"
         },
         {
           "word": "5D",
-          "guess": ""
+          "guess": "SONGS"
+        },
+        {
+          "word": "6A",
+          "guess": "KIER"
+        },
+        {
+          "word": "7A",
+          "guess": "DRAMA"
         }
       ],
-      "gave_up": true,
-      "words_solved": 5
+      "gave_up": false,
+      "words_solved": 3
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "CAST"
+          "word": "3A",
+          "guess": "LEAGUE"
+        },
+        {
+          "word": "5A",
+          "guess": "SEASON"
+        },
+        {
+          "word": "5D",
+          "guess": "SONGS"
+        },
+        {
+          "word": "2D",
+          "guess": "DRUGS"
+        },
+        {
+          "word": "1A",
+          "guess": "PORTER"
         },
         {
           "word": "7A",
-          "guess": "EUROPE"
+          "guess": "DRAMA"
         },
         {
           "word": "6A",
           "guess": ""
         },
         {
-          "word": "8A",
-          "guess": ""
-        },
-        {
-          "word": "4A",
-          "guess": ""
-        },
-        {
-          "word": "2D",
+          "word": "4D",
           "guess": ""
         }
       ],
-      "gave_up": true,
-      "words_solved": 2
+      "gave_up": false,
+      "words_solved": 4
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "5D",
-          "guess": "RIVER"
-        },
-        {
-          "word": "7A",
-          "guess": "EUROPE"
-        },
-        {
-          "word": "8A",
-          "guess": "KEIR"
-        },
-        {
-          "word": "6A",
-          "guess": ""
-        },
-        {
-          "word": "3D",
-          "guess": ""
-        },
-        {
-          "word": "1D",
-          "guess": ""
-        },
-        {
-          "word": "4A",
+          "word": "1A",
           "guess": ""
         },
         {
           "word": "2D",
-          "guess": ""
+          "guess": "BLACK"
+        },
+        {
+          "word": "3A",
+          "guess": "LEAGUE"
+        },
+        {
+          "word": "4D",
+          "guess": "INFLATE"
+        },
+        {
+          "word": "5A",
+          "guess": "SEASON"
+        },
+        {
+          "word": "5D",
+          "guess": "SONGS"
+        },
+        {
+          "word": "6A",
+          "guess": "JOHN"
+        },
+        {
+          "word": "7A",
+          "guess": "MUSIC"
         }
       ],
       "gave_up": false,
-      "words_solved": 3
+      "words_solved": 5
     }
   ]
 }

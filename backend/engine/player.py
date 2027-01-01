@@ -1,8 +1,11 @@
 from __future__ import annotations
 
+import json
 import math
 import re
 from typing import Dict, List, Set, Tuple
+
+from .groq_client import chat_json, is_groq_enabled
 
 WORD_RE = re.compile(r"\b[A-Za-z]+\b")
 TOKEN_RE = re.compile(r"[a-z]+")
@@ -181,58 +184,130 @@ def _score_word_attempt(
     return best_guess, max(0.0, min(0.99, best_conf))
 
 
+def _llm_plan_puzzle(
+    persona: str,
+    cfg: dict,
+    sanitized_words: List[dict],
+) -> List[Tuple[str, str]] | None:
+    options = []
+    for w in sanitized_words:
+        on_topic = w["topic"] == cfg["topic"]
+        evidence = w["article_text"][:320] if on_topic else w["headline"]
+        options.append(
+            {
+                "id": w["id"],
+                "topic": w["topic"],
+                "length": w["length"],
+                "clue": w["clue"],
+                "reading_mode": "full_article" if on_topic else "headline_only",
+                "news_text": evidence,
+            }
+        )
+
+    persona_desc = {
+        "sports_fan": "an avid sports fan (reads full sports articles, only headlines for everything else)",
+        "entertainment_fan": "a film/music/celebrity fan (reads full entertainment articles, only headlines for everything else)",
+        "current_affairs_fan": "a politics/business/tech reader (reads full current affairs articles, only headlines for everything else)",
+    }[persona]
+
+    system_prompt = (
+        f"You are playing an 8-word news crossword as {persona_desc}. "
+        "Order ALL 8 words from most confident to least confident and give your best guess "
+        "for each word using ONLY the provided clue, length, and news_text. "
+        "Important: if a word is headline_only and you genuinely cannot determine the exact word, "
+        "leave guess as empty string \"\". "
+        "Each non-empty guess MUST be uppercase A-Z matching the exact length. "
+        "Return strict JSON: {\"attempts\": [{\"word\": \"<id>\", \"guess\": \"<WORD_OR_EMPTY>\"}]}"
+    )
+    user_prompt = json.dumps({"words": options}, ensure_ascii=False)
+    res = chat_json(system_prompt, user_prompt, temperature=0.2, max_tokens=700)
+    if not res or not isinstance(res.get("attempts"), list):
+        return None
+
+    valid_ids = {w["id"]: w for w in sanitized_words}
+    seen: Set[str] = set()
+    plan: List[Tuple[str, str]] = []
+    for item in res["attempts"]:
+        if not isinstance(item, dict):
+            continue
+        wid = str(item.get("word", "")).strip()
+        if wid not in valid_ids or wid in seen:
+            continue
+        seen.add(wid)
+        guess = re.sub(r"[^A-Z]", "", str(item.get("guess", "")).upper())
+        if guess and len(guess) != valid_ids[wid]["length"]:
+            guess = ""
+        plan.append((wid, guess))
+
+    return plan if len(plan) >= 4 else None
+
+
 def play_puzzle_as_persona(
     persona: str,
     sanitized_words: List[dict],
     answer_oracle_fn,
 ) -> dict:
-    """Play a single puzzle as one fixed persona with zero memory between calls.
-
-    Args:
-        persona: one of sports_fan, entertainment_fan, current_affairs_fan.
-        sanitized_words: list of word dicts WITHOUT the 'answer' field. Each has:
-            id, direction, row, col, length, clue, topic, headline, article_text.
-        answer_oracle_fn: callable(word_id, guess) -> (is_correct: bool, correct_letters: str | None)
-            Only returns the true word's letters if `guess` is CORRECT (mimicking
-            a crossword app locking in a right answer so its crossing letters show).
-    """
     cfg = PERSONA_CONFIG[persona]
     miss_limit = cfg["miss_limit"]
     threshold = cfg["confidence_threshold"]
+    use_llm = is_groq_enabled()
+
+    if use_llm:
+        plan = _llm_plan_puzzle(persona, cfg, sanitized_words)
+        if plan is not None:
+            planned_ids = {wid for wid, _ in plan}
+            for w in sanitized_words:
+                if w["id"] not in planned_ids:
+                    plan.append((w["id"], ""))
+
+            attempts: List[dict] = []
+            streak = 0
+            solved_count = 0
+            for wid, guess in plan:
+                if streak >= miss_limit:
+                    break
+                is_correct = answer_oracle_fn(wid, guess)
+                attempts.append({"word": wid, "guess": guess})
+                if is_correct:
+                    streak = 0
+                    solved_count += 1
+                else:
+                    streak += 1
+
+            return {
+                "persona": persona,
+                "attempts": attempts,
+                "gave_up": streak >= miss_limit,
+                "words_solved": solved_count,
+            }
 
     remaining = list(sanitized_words)
     known_board: Dict[Tuple[int, int], str] = {}
-    attempts: List[dict] = []
+    attempts = []
     streak = 0
     solved_count = 0
 
     while remaining and streak < miss_limit:
-        # Score all remaining words from the persona's current knowledge state
         options = []
         for w in remaining:
             guess, conf = _score_word_attempt(w, known_board, cfg)
             on_topic_pref = 0.04 if w["topic"] == cfg["topic"] else 0.0
             options.append((conf + on_topic_pref, conf, guess, w))
 
-        # Pick the word the persona feels most confident trying next
         options.sort(key=lambda x: (x[0], x[1]), reverse=True)
         _, best_conf, best_guess, chosen = options[0]
-        remaining.remove(chosen)
 
-        # Decide whether to commit the guess or abstain (leave blank)
         submitted = best_guess if (best_guess and best_conf >= threshold) else ""
-        # Edge case: if persona has already reached a plausible single candidate with
-        # high overlap, still guess it; otherwise leave blank ("") to avoid random typos.
         if submitted and best_conf < threshold - 0.08:
             submitted = ""
 
+        remaining.remove(chosen)
         is_correct = answer_oracle_fn(chosen["id"], submitted)
         attempts.append({"word": chosen["id"], "guess": submitted})
 
         if is_correct:
             streak = 0
             solved_count += 1
-            # Fill crossing letters on persona's board from its OWN correct guess
             for cell, ch in zip(_word_cells(chosen), submitted):
                 known_board[cell] = ch
         else:

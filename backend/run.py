@@ -16,6 +16,7 @@ FRONTEND_PUBLIC_OUTPUT = REPO_ROOT / "frontend" / "public" / "output"
 
 from engine.creator import CreatorAgent, CreatorPolicy
 from engine.extractor import extract_candidates
+from engine.groq_client import get_groq_model, is_groq_enabled
 from engine.news_fetcher import cache_feeds, load_news_for_date, summarize_cache
 from engine.player import play_all_personas
 from engine.verifier import verify_puzzle
@@ -83,8 +84,12 @@ def main() -> int:
     creator = CreatorAgent(CreatorPolicy())
     _write_json(POLICY_DIR / "policy_initial.json", creator.policy.to_dict())
 
+    groq_on = is_groq_enabled()
+    print(f"== AI Mode: {'Groq LLM (' + get_groq_model() + ')' if groq_on else 'Local Heuristic Fallback (no GROQ_API_KEY set)'} ==\n")
+
     improvement_log = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
+        "ai_mode": f"groq:{get_groq_model()}" if groq_on else "heuristic_fallback",
         "target_band": {"min": 5, "max": 6, "total_words": 8},
         "training_dates": train_dates,
         "final_dates": final_dates,
@@ -120,6 +125,7 @@ def main() -> int:
 
         # Creator reads play logs, diagnoses errors, and updates its own policy
         entry = creator.improve(puzzle, plays, round_num=idx)
+        entry["news_date"] = news_date
         entry["verification_pass"] = ok
         improvement_log["rounds"].append(entry)
         _write_json(POLICY_DIR / f"policy_after_round_{idx}.json", creator.policy.to_dict())

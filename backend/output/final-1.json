@@ -2,38 +2,24 @@
   "puzzle_id": "final-1",
   "news_date": "2026-12-29",
   "grid": [
-    "M##STORY#",
-    "A###E#I##",
-    "R###S#C##",
-    "K#MATCH##",
-    "E##P##A##",
-    "THEATER##",
-    "###R##D##",
-    "GINTY####",
-    "#########"
+    "#########",
+    "###MADRID",
+    "##C##E###",
+    "S#RUGBY#M",
+    "U#O##U##U",
+    "R#W#STEEL",
+    "FANS####L",
+    "E#######I",
+    "D#######N"
   ],
   "words": [
     {
-      "id": "1D",
-      "direction": "down",
-      "row": 1,
-      "col": 1,
-      "answer": "MARKET",
-      "clue": "...icial intelligence as the technology upends the labour _____, the boss of Britain’s biggest recruitment company has said.",
-      "topic": "current_affairs",
-      "source": {
-        "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
-        "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
-        "published_date": "2026-12-29"
-      }
-    },
-    {
-      "id": "2A",
+      "id": "1A",
       "direction": "across",
-      "row": 1,
+      "row": 2,
       "col": 4,
-      "answer": "STORY",
-      "clue": "...merged from dictatorship – and challenges the familiar _____ of the Movida Madrileña Strange things happen when a dictator di...",
+      "answer": "MADRID",
+      "clue": "the gloriously strange soundtrack of Spain’s post-Franco underground",
       "topic": "entertainment",
       "source": {
         "title": "‘Madrid, you’re boring me to death’: the gloriously strange soundtrack of Spain’s post-Franco underground",
@@ -42,30 +28,44 @@
       }
     },
     {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "DEBUT",
+      "clue": "Jesse Eisenberg writing The _____ for Julianne Moore was 'dumb'",
+      "topic": "entertainment",
+      "source": {
+        "title": "Jesse Eisenberg writing The Debut for Julianne Moore was 'dumb'",
+        "url": "https://www.bbc.co.uk/news/videos/cqevve3vdex7o?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
       "id": "3D",
       "direction": "down",
-      "row": 1,
-      "col": 5,
-      "answer": "TEST",
-      "clue": "England surrender to a chastening defeat in the second _____ after their top order is steamrollered by South Africa at Centurion Park.",
+      "row": 3,
+      "col": 3,
+      "answer": "CROWN",
+      "clue": "...omen’s drinks have submitted a file of evidence to the _____ Prosecution Service (CPS).",
       "topic": "sports",
       "source": {
-        "title": "England crumble to huge defeat in second Test",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o?at_medium=RSS&at_campaign=rss",
+        "title": "Former England cricketer could face charges over sexual assault and drink-spiking allegations",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/former-england-cricketer-could-face-charges-over-sexual-assault-and-drink-spiking-allegations",
         "published_date": "2026-12-29"
       }
     },
     {
       "id": "4D",
       "direction": "down",
-      "row": 1,
-      "col": 7,
-      "answer": "RICHARD",
-      "clue": "Low-budget vagina! _____ E Grant’s gaffe! It’s the most jaw-dropping TV moments of 2026",
-      "topic": "entertainment",
+      "row": 4,
+      "col": 1,
+      "answer": "SURFED",
+      "clue": "Man who sofa _____ for two years calls for housing action",
+      "topic": "current_affairs",
       "source": {
-        "title": "Low-budget vagina! Richard E Grant’s gaffe! It’s the most jaw-dropping TV moments of 2026",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/best-shocking-tv-moments-2026",
+        "title": "Man who sofa surfed for two years calls for housing action",
+        "url": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss",
         "published_date": "2026-12-29"
       }
     },
@@ -74,12 +74,12 @@
       "direction": "across",
       "row": 4,
       "col": 3,
-      "answer": "MATCH",
-      "clue": "Test _____ Special Podcast",
+      "answer": "RUGBY",
+      "clue": "The _____ World Cup keeps the sport afloat but a flawed format for Austral...",
       "topic": "sports",
       "source": {
-        "title": "Test Match Special Podcast",
-        "url": "https://www.bbc.co.uk/sounds/play/p0pwk2h8?at_medium=RSS&at_campaign=rss",
+        "title": "The Breakdown | World Rugby has taken its prize asset and butchered it. What could possibly go wrong?",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/world-rugby-butchered-rugby-world-cup-format-australia-2027",
         "published_date": "2026-12-29"
       }
     },
@@ -87,13 +87,13 @@
       "id": "6D",
       "direction": "down",
       "row": 4,
-      "col": 4,
-      "answer": "APART",
-      "clue": "What sets human consciousness _____ from AI? - video",
+      "col": 9,
+      "answer": "MULLIN",
+      "clue": "...iences far greater than when I was in parliament Chris _____ was Labour MP for Sunderland South from 1987 to 2010 There are o...",
       "topic": "current_affairs",
       "source": {
-        "title": "What sets human consciousness apart from AI? - video",
-        "url": "https://www.theguardian.com/science/video/2026/dec/29/what-sets-human-consciousness-apart-from-ai-video",
+        "title": "The best year: There’s nothing so ex as an ex-MP, so standing down in 2010 was a gamble. My diaries saved me | Chris Mullin",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/29/best-year-mp-diaries-parliament-2010",
         "published_date": "2026-12-29"
       }
     },
@@ -101,27 +101,27 @@
       "id": "7A",
       "direction": "across",
       "row": 6,
-      "col": 1,
-      "answer": "THEATER",
-      "clue": "...ble moment of patriotism On 23 January 1955, NBC Opera _____ presented Puccini’s Tosca .",
-      "topic": "entertainment",
+      "col": 5,
+      "answer": "STEEL",
+      "clue": "...the start of production, with dancing, fireworks and a _____ sculpture of the Hindu god Ganesh to bring good luck.",
+      "topic": "current_affairs",
       "source": {
-        "title": "The spellbinding soprano who changed the world: Leontyne Price at 100",
-        "url": "https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
+        "title": "Sanjeev Gupta was once seen as steel’s saviour. Now his empire is collapsing",
+        "url": "https://www.theguardian.com/business/2026/dec/29/sanjeev-gupta-steel-saviour-empire-collapsing",
         "published_date": "2026-12-29"
       }
     },
     {
       "id": "8A",
       "direction": "across",
-      "row": 8,
+      "row": 7,
       "col": 1,
-      "answer": "GINTY",
-      "clue": "In Ireland, we desperately need more homes. But we don’t need them dotted across the countryside | Cian _____",
-      "topic": "current_affairs",
+      "answer": "FANS",
+      "clue": "The amateur goalkeepers with millions of online _____",
+      "topic": "sports",
       "source": {
-        "title": "In Ireland, we desperately need more homes. But we don’t need them dotted across the countryside | Cian Ginty",
-        "url": "https://www.theguardian.com/commentisfree/2026/dec/29/ireland-build-rural-houses-housing-crisis-homes",
+        "title": "The amateur goalkeepers with millions of online fans",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o?at_medium=RSS&at_campaign=rss",
         "published_date": "2026-12-29"
       }
     }
@@ -131,118 +131,102 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "3D",
-          "guess": "TEST"
+          "word": "8A",
+          "guess": "FANS"
         },
         {
-          "word": "5A",
-          "guess": "MATCH"
+          "word": "3D",
+          "guess": "WOMEN"
         },
         {
           "word": "4D",
-          "guess": "RICHARD"
+          "guess": "SURFED"
         },
         {
-          "word": "6D",
-          "guess": "APART"
-        },
-        {
-          "word": "8A",
-          "guess": "GINTY"
-        },
-        {
-          "word": "2A",
+          "word": "5A",
           "guess": ""
         },
         {
-          "word": "7A",
+          "word": "2D",
           "guess": ""
         },
         {
-          "word": "1D",
+          "word": "1A",
           "guess": ""
         }
       ],
       "gave_up": true,
-      "words_solved": 5
+      "words_solved": 2
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "4D",
-          "guess": "RICHARD"
+          "word": "2D",
+          "guess": "DEBUT"
         },
         {
-          "word": "7A",
-          "guess": "THEATER"
-        },
-        {
-          "word": "2A",
-          "guess": "STORY"
-        },
-        {
-          "word": "6D",
-          "guess": "APART"
-        },
-        {
-          "word": "5A",
-          "guess": "MATCH"
+          "word": "1A",
+          "guess": "MADRID"
         },
         {
           "word": "8A",
-          "guess": "GINTY"
+          "guess": ""
         },
         {
-          "word": "3D",
-          "guess": "TEST"
+          "word": "4D",
+          "guess": ""
         },
         {
-          "word": "1D",
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
           "guess": ""
         }
       ],
-      "gave_up": false,
-      "words_solved": 7
+      "gave_up": true,
+      "words_solved": 2
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "MARKET"
-        },
-        {
-          "word": "6D",
-          "guess": ""
+          "word": "4D",
+          "guess": "SURFED"
         },
         {
           "word": "8A",
-          "guess": ""
+          "guess": "FANS"
         },
         {
-          "word": "4D",
-          "guess": "RICHARD"
+          "word": "7A",
+          "guess": "STEEL"
+        },
+        {
+          "word": "6D",
+          "guess": "MULLIN"
+        },
+        {
+          "word": "2D",
+          "guess": "DEBUT"
+        },
+        {
+          "word": "1A",
+          "guess": "MADRID"
         },
         {
           "word": "5A",
-          "guess": "MATCH"
+          "guess": ""
         },
         {
           "word": "3D",
           "guess": ""
-        },
-        {
-          "word": "7A",
-          "guess": ""
-        },
-        {
-          "word": "2A",
-          "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 3
+      "words_solved": 6
     }
   ]
 }

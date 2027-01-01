@@ -2,38 +2,24 @@
   "puzzle_id": "round-2",
   "news_date": "2026-12-25",
   "grid": [
-    "F#####B##",
-    "L###SCOTT",
-    "I##G##O##",
-    "G#CRICKET",
-    "H##A##S#E",
-    "TRUMP###A",
-    "###M####M",
-    "#ABYSS###",
-    "#########"
+    "######B##",
+    "#NASA#O##",
+    "###C##O##",
+    "##CRICKET",
+    "#N#I##S#R",
+    "#U#P####I",
+    "WRITER##O",
+    "#S#######",
+    "HELEN####"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 1,
-      "answer": "FLIGHT",
-      "clue": "Next month could see an un-crewed return to _____ of Boeing’s Starliner capsule, which underwent a near-total over...",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Problematic capsules to next-gen moon landers: Nasa looks to bigger horizons in 2027",
-        "url": "https://www.theguardian.com/science/2026/dec/25/nasa-2027-plans",
-        "published_date": "2026-12-25"
-      }
-    },
-    {
-      "id": "2D",
-      "direction": "down",
-      "row": 1,
       "col": 7,
       "answer": "BOOKS",
-      "clue": "Children’s and teens roundup – the best new picture _____ and novels",
+      "clue": "Arts & entertainment brief (5): Children’s and teens roundup – the best new picture _____ and novels",
       "topic": "entertainment",
       "source": {
         "title": "Children’s and teens roundup – the best new picture books and novels",
@@ -42,35 +28,35 @@
       }
     },
     {
-      "id": "3A",
+      "id": "2A",
       "direction": "across",
       "row": 2,
-      "col": 5,
-      "answer": "SCOTT",
-      "clue": "...d woman \"maneuvering her career the way she wants to.\" _____ latest album is To Whom This May Concern .",
-      "topic": "entertainment",
+      "col": 2,
+      "answer": "NASA",
+      "clue": "...s: these are biggest highlights – and challenges – for _____ and its private partners in 2027 during what promises to be a si...",
+      "topic": "current_affairs",
       "source": {
-        "title": "Singer Jill Scott is doing what she wants: 'Everything has led me to this place'",
-        "url": "https://www.npr.org/2026/12/25/nx-s1-6088801/singer-jill-scott-is-doing-what-she-wants-everything-has-led-me-to-this-place",
+        "title": "Problematic capsules to next-gen moon landers: Nasa looks to bigger horizons in 2027",
+        "url": "https://www.theguardian.com/science/2026/dec/25/nasa-2027-plans",
         "published_date": "2026-12-25"
       }
     },
     {
-      "id": "4D",
+      "id": "3D",
       "direction": "down",
-      "row": 3,
+      "row": 2,
       "col": 4,
-      "answer": "GRAMMY",
-      "clue": "The _____-winning singer describes herself as a 53-year-old woman \"maneuve...",
+      "answer": "SCRIPT",
+      "clue": "...of course play anything a _____ requires, but one of her...",
       "topic": "entertainment",
       "source": {
-        "title": "Singer Jill Scott is doing what she wants: 'Everything has led me to this place'",
-        "url": "https://www.npr.org/2026/12/25/nx-s1-6088801/singer-jill-scott-is-doing-what-she-wants-everything-has-led-me-to-this-place",
+        "title": "Amandaland: The Ghost of Christmas Past review – a perfectly curled ribbon of festive ridiculousness",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/amandaland-the-ghost-of-christmas-past-review-a-perfectly-curled-ribbon-of-festive-ridiculousness",
         "published_date": "2026-12-25"
       }
     },
     {
-      "id": "5A",
+      "id": "4A",
       "direction": "across",
       "row": 4,
       "col": 3,
@@ -84,44 +70,58 @@
       }
     },
     {
-      "id": "6D",
+      "id": "5D",
       "direction": "down",
       "row": 4,
       "col": 9,
-      "answer": "TEAM",
-      "clue": "Premier League fans assess the season so far",
-      "topic": "sports",
+      "answer": "TRIO",
+      "clue": "...joy and the Tara Clerkin _____ push their spacey instrumentals into...",
+      "topic": "entertainment",
       "source": {
-        "title": "‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far",
-        "url": "https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far",
+        "title": "The 10 best experimental albums of 2026",
+        "url": "https://www.theguardian.com/music/2026/dec/25/the-10-best-experimental-albums-of-2026",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "NURSE",
+      "clue": "Paul _____ is president of the Royal Society.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "The best year: In 1986, my lab made a discovery that would change our understanding of life | Paul Nurse",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/25/best-year-1986-discovery-human-yeast-cells-life-forms-genes",
         "published_date": "2026-12-25"
       }
     },
     {
       "id": "7A",
       "direction": "across",
-      "row": 6,
+      "row": 7,
       "col": 1,
-      "answer": "TRUMP",
-      "clue": "...ed return of Boeing’s Starliner as timeline looms over _____’s directive to land Americans on the moon A problematic crew cap...",
+      "answer": "WRITER",
+      "clue": "Helen Pilcher is a science _____ and author",
       "topic": "current_affairs",
       "source": {
-        "title": "Problematic capsules to next-gen moon landers: Nasa looks to bigger horizons in 2027",
-        "url": "https://www.theguardian.com/science/2026/dec/25/nasa-2027-plans",
+        "title": "Hate compulsory cheer at Christmas? Here’s why science is on your side | Helen Pilcher",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/25/christmas-compulsory-cheer-science-forced-smile-festive-spirit",
         "published_date": "2026-12-25"
       }
     },
     {
       "id": "8A",
       "direction": "across",
-      "row": 8,
-      "col": 2,
-      "answer": "ABYSS",
-      "clue": "Teetering on the edge of an _____? It’s Dominik Diamond’s gaming review of 2026",
+      "row": 9,
+      "col": 1,
+      "answer": "HELEN",
+      "clue": "_____ Pilcher is a science writer and author",
       "topic": "current_affairs",
       "source": {
-        "title": "Teetering on the edge of an abyss? It’s Dominik Diamond’s gaming review of 2026",
-        "url": "https://www.theguardian.com/games/2026/dec/25/dominik-diamond-gaming-review-of-2026",
+        "title": "Hate compulsory cheer at Christmas? Here’s why science is on your side | Helen Pilcher",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/25/christmas-compulsory-cheer-science-forced-smile-festive-spirit",
         "published_date": "2026-12-25"
       }
     }
@@ -131,66 +131,74 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "5A",
+          "word": "4A",
           "guess": "CRICKET"
         },
         {
-          "word": "6D",
-          "guess": "TEAM"
-        },
-        {
-          "word": "2D",
+          "word": "1D",
           "guess": "BOOKS"
         },
         {
+          "word": "2A",
+          "guess": "NASA"
+        },
+        {
+          "word": "7A",
+          "guess": "WRITER"
+        },
+        {
           "word": "8A",
-          "guess": ""
+          "guess": "HELEN"
         },
         {
-          "word": "3A",
-          "guess": ""
+          "word": "3D",
+          "guess": "ARTIST"
         },
         {
-          "word": "4D",
+          "word": "5D",
+          "guess": "BAND"
+        },
+        {
+          "word": "6D",
           "guess": ""
         }
       ],
       "gave_up": true,
-      "words_solved": 3
+      "words_solved": 5
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "3A",
-          "guess": "SCOTT"
-        },
-        {
-          "word": "2D",
+          "word": "1D",
           "guess": "BOOKS"
         },
         {
-          "word": "4D",
-          "guess": "GRAMMY"
-        },
-        {
-          "word": "5A",
+          "word": "4A",
           "guess": "CRICKET"
         },
         {
-          "word": "8A",
-          "guess": "ABYSS"
+          "word": "5D",
+          "guess": "TRIO"
         },
         {
           "word": "6D",
-          "guess": "TEAM"
+          "guess": "NURSE"
         },
         {
           "word": "7A",
-          "guess": ""
+          "guess": "WRITER"
         },
         {
-          "word": "1D",
+          "word": "8A",
+          "guess": "HELEN"
+        },
+        {
+          "word": "3D",
+          "guess": "ARTIST"
+        },
+        {
+          "word": "2A",
           "guess": ""
         }
       ],
@@ -201,40 +209,40 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
+          "word": "4A",
+          "guess": "CRICKET"
+        },
+        {
+          "word": "6D",
+          "guess": "NURSE"
+        },
+        {
           "word": "1D",
-          "guess": "FLIGHT"
+          "guess": "BOOKS"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
         },
         {
           "word": "7A",
-          "guess": "TRUMP"
+          "guess": "EXPERT"
         },
         {
           "word": "8A",
           "guess": ""
-        },
-        {
-          "word": "2D",
-          "guess": ""
-        },
-        {
-          "word": "5A",
-          "guess": ""
-        },
-        {
-          "word": "6D",
-          "guess": ""
-        },
-        {
-          "word": "4D",
-          "guess": ""
-        },
-        {
-          "word": "3A",
-          "guess": ""
         }
       ],
-      "gave_up": true,
-      "words_solved": 2
+      "gave_up": false,
+      "words_solved": 3
     }
   ]
 }

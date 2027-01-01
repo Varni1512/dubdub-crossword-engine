@@ -1,11 +1,13 @@
 from __future__ import annotations
 
 import copy
+import json
 from dataclasses import asdict, dataclass, field
 from typing import Dict, List, Tuple
 
-from .extractor import extract_candidates
+from .extractor import _contains_answer, extract_candidates
 from .grid_builder import build_grid
+from .groq_client import chat_json, get_groq_model, is_groq_enabled
 from .verifier import verify_puzzle
 
 TOPICS = ("sports", "entertainment", "current_affairs")
@@ -110,6 +112,9 @@ class CreatorAgent:
             )
             article_texts[rw["id"]] = cand["article_text"]
 
+        if is_groq_enabled():
+            self._rewrite_clues_with_groq(words_out, article_texts)
+
         puzzle = {
             "puzzle_id": puzzle_id,
             "news_date": news_date,
@@ -118,6 +123,54 @@ class CreatorAgent:
             "plays": [],
         }
         return puzzle, article_texts
+
+    def _rewrite_clues_with_groq(
+        self,
+        words_out: List[dict],
+        article_texts: Dict[str, str],
+    ) -> None:
+        items = []
+        for w in words_out:
+            diff = self.policy.clue_difficulty.get(w["topic"], 0.5)
+            tier, _ = _pick_clue_tier(diff, True)
+            items.append(
+                {
+                    "id": w["id"],
+                    "answer": w["answer"],
+                    "length": len(w["answer"]),
+                    "topic": w["topic"],
+                    "difficulty": tier,
+                    "article": article_texts.get(w["id"], w["source"]["title"])[:320],
+                }
+            )
+
+        system_prompt = (
+            "You are a senior newspaper crossword editor. Write crisp, fun, accurate "
+            "clues (max 14 words each) for the given daily news words. "
+            "STRICT RULES: "
+            "1) Never include the answer word or its stem inside the clue. "
+            "2) Match requested difficulty: "
+            "'easy' = direct factual hint solvable from a headline; "
+            "'medium' = clear news-context definition without giving it away; "
+            "'hard' = clever, oblique angle using article detail. "
+            "3) Return strict JSON: {\"clues\": {\"<id>\": \"<clue text>\"}}."
+        )
+        user_prompt = json.dumps({"words": items}, ensure_ascii=False)
+        res = chat_json(system_prompt, user_prompt, temperature=0.45, max_tokens=700)
+        if not res or not isinstance(res.get("clues"), dict):
+            return
+
+        clue_map = res["clues"]
+        for w in words_out:
+            new_clue = clue_map.get(w["id"])
+            if not isinstance(new_clue, str):
+                continue
+            cleaned = new_clue.strip().strip('"')
+            if len(cleaned) < 10 or len(cleaned) > 160:
+                continue
+            if _contains_answer(cleaned, w["answer"]):
+                continue
+            w["clue"] = cleaned
 
     def analyze_round(self, puzzle: dict, plays: List[dict]) -> dict:
         """Summarize how each persona performed on a puzzle (read-only analysis)."""
@@ -179,6 +232,11 @@ class CreatorAgent:
         before = self.policy.to_dict()
         analysis = self.analyze_round(puzzle, plays)
         stats = analysis["persona_stats"]
+        if is_groq_enabled():
+            llm_result = self._improve_with_groq(before, analysis, round_num)
+            if llm_result is not None:
+                return llm_result
+
         changes: List[str] = []
 
         # Track who is below/above target
@@ -296,4 +354,84 @@ class CreatorAgent:
             "changes": changes,
             "policy_before": before,
             "policy_after": after,
+            "updated_by": "heuristic_controller",
+        }
+
+    def _improve_with_groq(
+        self,
+        before: dict,
+        analysis: dict,
+        round_num: int,
+    ) -> dict | None:
+        system_prompt = (
+            "You are a self-improving crossword creator agent. "
+            "After each round, three fixed personas play your 8-word puzzle. "
+            "Goal: every persona solves 5 or 6 out of 8 words. Fewer than 5 is too hard; "
+            "more than 6 is too easy. "
+            "Given ONLY the play stats and current policy, return an updated policy JSON:\n"
+            "{\n"
+            '  "topic_quotas": {"sports": int, "entertainment": int, "current_affairs": int},\n'
+            '  "clue_difficulty": {"sports": float, "entertainment": float, "current_affairs": float},\n'
+            '  "max_article_only_words": int,\n'
+            '  "target_intersections": int,\n'
+            '  "reasons": ["short clear bullet explaining each change"]\n'
+            "}\n"
+            "Constraints: topic_quotas must sum to 8 (each 1..5), clue_difficulty in [0.20, 0.90], "
+            "max_article_only_words in [1, 5], target_intersections in [1, 2]."
+        )
+        user_prompt = json.dumps(
+            {
+                "round": round_num,
+                "current_policy": before,
+                "topic_counts": analysis["topic_counts"],
+                "persona_results": analysis["persona_stats"],
+            },
+            ensure_ascii=False,
+        )
+        res = chat_json(system_prompt, user_prompt, temperature=0.25, max_tokens=500)
+        if not res:
+            return None
+
+        quotas = res.get("topic_quotas")
+        diffs = res.get("clue_difficulty")
+        reasons = res.get("reasons")
+        if not isinstance(quotas, dict) or not isinstance(diffs, dict):
+            return None
+
+        try:
+            q_clean = {t: max(1, min(5, int(quotas[t]))) for t in TOPICS}
+            # Ensure quotas sum strictly to 8
+            while sum(q_clean.values()) > 8:
+                biggest = max(TOPICS, key=lambda t: q_clean[t])
+                q_clean[biggest] -= 1
+            while sum(q_clean.values()) < 8:
+                smallest = min(TOPICS, key=lambda t: q_clean[t])
+                q_clean[smallest] += 1
+
+            d_clean = {t: _clamp(float(diffs[t]), lo=0.20, hi=0.90) for t in TOPICS}
+            art_cap = max(1, min(5, int(res.get("max_article_only_words", self.policy.max_article_only_words))))
+            cross = max(1, min(2, int(res.get("target_intersections", self.policy.target_intersections))))
+        except Exception:
+            return None
+
+        self.policy.topic_quotas = q_clean
+        self.policy.clue_difficulty = d_clean
+        self.policy.max_article_only_words = art_cap
+        self.policy.target_intersections = cross
+
+        changes = [str(r).strip() for r in reasons if str(r).strip()] if isinstance(reasons, list) else []
+        if not changes:
+            changes = [f"Groq ({get_groq_model()}) updated policy based on Round {round_num} results."]
+
+        return {
+            "round": round_num,
+            "puzzle_id": f"round-{round_num}",
+            "news_date": analysis.get("news_date", ""),
+            "topic_counts": analysis["topic_counts"],
+            "persona_results": analysis["persona_stats"],
+            "in_target_count": sum(1 for s in analysis["persona_stats"].values() if s["status"] == "on_target"),
+            "changes": changes,
+            "policy_before": before,
+            "policy_after": self.policy.to_dict(),
+            "updated_by": f"groq:{get_groq_model()}",
         }

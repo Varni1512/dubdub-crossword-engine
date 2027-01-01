@@ -19,7 +19,7 @@
       "row": 1,
       "col": 1,
       "answer": "FRANCE",
-      "clue": "...NBA All-Star-esque third-place win over _____ , there would never have...",
+      "clue": "Which country hosted the 2026 World Cup, where Kane topped the Guardian list?",
       "topic": "sports",
       "source": {
         "title": "Harry Kane and the gamble that paid off to make him the best in the world",
@@ -33,7 +33,7 @@
       "row": 1,
       "col": 1,
       "answer": "FTSE",
-      "clue": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the _____ 100.",
+      "clue": "What index saw Imperial Brands exit after a £30bn takeover?",
       "topic": "current_affairs",
       "source": {
         "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
@@ -47,7 +47,7 @@
       "row": 2,
       "col": 9,
       "answer": "UKRAINE",
-      "clue": "Musk's SpaceX says it restricted satellite speeds in _____ over drone warfare",
+      "clue": "Which nation prompted SpaceX to curb satellite speeds amid drone activity?",
       "topic": "current_affairs",
       "source": {
         "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
@@ -61,7 +61,7 @@
       "row": 3,
       "col": 1,
       "answer": "SEASON",
-      "clue": "...turning the name of the _____ into a purposeful verb: “Wintering...",
+      "clue": "What word describes the months Katherine May’s memoir seeks to warm?",
       "topic": "entertainment",
       "source": {
         "title": "Wintering by Katherine May audiobook review – finding joy in the season",
@@ -75,7 +75,7 @@
       "row": 3,
       "col": 3,
       "answer": "ALBUM",
-      "clue": "...culture of 2026 A magical _____ in two distinct halves, showing...",
+      "clue": "What term labels a folk record split into two contrasting halves?",
       "topic": "entertainment",
       "source": {
         "title": "The 10 best folk albums of 2026",
@@ -89,7 +89,7 @@
       "row": 5,
       "col": 5,
       "answer": "META",
-      "clue": "Sale of _____ smart glasses banned in Netherlands",
+      "clue": "Which company’s glasses sale was halted in the Netherlands?",
       "topic": "current_affairs",
       "source": {
         "title": "Sale of Meta smart glasses banned in Netherlands",
@@ -103,7 +103,7 @@
       "row": 6,
       "col": 1,
       "answer": "TRUCE",
-      "clue": "US and China agree to extend trade _____ by six months",
+      "clue": "What term describes the six‑month pause in US‑China trade talks?",
       "topic": "current_affairs",
       "source": {
         "title": "US and China agree to extend trade truce by six months",
@@ -117,7 +117,7 @@
       "row": 8,
       "col": 4,
       "answer": "FARAGE",
-      "clue": "_____ taxes not being investigated by HMRC, Reform UK says",
+      "clue": "Which former UK leader’s tax probes were denied by Reform UK?",
       "topic": "current_affairs",
       "source": {
         "title": "Farage taxes not being investigated by HMRC, Reform UK says",
@@ -132,42 +132,78 @@
       "attempts": [
         {
           "word": "1A",
-          "guess": ""
+          "guess": "UNITED"
+        },
+        {
+          "word": "1D",
+          "guess": "FTSE"
         },
         {
           "word": "2D",
-          "guess": ""
+          "guess": "UKRAINE"
         },
         {
-          "word": "5D",
-          "guess": ""
-        }
-      ],
-      "gave_up": true,
-      "words_solved": 0
-    },
-    {
-      "persona": "entertainment_fan",
-      "attempts": [
+          "word": "3A",
+          "guess": "WINTER"
+        },
         {
           "word": "4D",
           "guess": ""
         },
         {
+          "word": "5D",
+          "guess": "META"
+        },
+        {
+          "word": "6A",
+          "guess": "TRUCE"
+        },
+        {
+          "word": "7A",
+          "guess": "FARAGE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "UNITED"
+        },
+        {
+          "word": "1D",
+          "guess": "FTSE"
+        },
+        {
           "word": "2D",
-          "guess": ""
+          "guess": "UKRAINE"
         },
         {
           "word": "3A",
-          "guess": ""
+          "guess": "WINTER"
         },
         {
           "word": "5D",
+          "guess": "META"
+        },
+        {
+          "word": "6A",
+          "guess": "TRUCE"
+        },
+        {
+          "word": "7A",
+          "guess": "FARAGE"
+        },
+        {
+          "word": "4D",
           "guess": ""
         }
       ],
-      "gave_up": true,
-      "words_solved": 0
+      "gave_up": false,
+      "words_solved": 5
     },
     {
       "persona": "current_affairs_fan",
@@ -177,28 +213,28 @@
           "guess": "FTSE"
         },
         {
-          "word": "7A",
-          "guess": "FARAGE"
+          "word": "2D",
+          "guess": "UKRAINE"
         },
         {
           "word": "5D",
           "guess": "META"
         },
         {
-          "word": "2D",
-          "guess": "UKRAINE"
-        },
-        {
           "word": "6A",
           "guess": "TRUCE"
         },
         {
+          "word": "7A",
+          "guess": "FARAGE"
+        },
+        {
           "word": "3A",
-          "guess": ""
+          "guess": "WINTER"
         },
         {
           "word": "1A",
-          "guess": ""
+          "guess": "UNITED"
         },
         {
           "word": "4D",

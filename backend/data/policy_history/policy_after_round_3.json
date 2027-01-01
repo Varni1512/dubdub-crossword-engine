@@ -1,13 +1,13 @@
 {
   "topic_quotas": {
     "sports": 2,
-    "entertainment": 3,
-    "current_affairs": 3
+    "entertainment": 2,
+    "current_affairs": 4
   },
   "clue_difficulty": {
-    "sports": 0.27,
-    "entertainment": 0.2,
-    "current_affairs": 0.2
+    "sports": 0.6,
+    "entertainment": 0.7,
+    "current_affairs": 0.65
   },
   "max_article_only_words": 2,
   "target_intersections": 2,

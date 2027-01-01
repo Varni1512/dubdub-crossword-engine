@@ -2,52 +2,24 @@
   "puzzle_id": "round-5",
   "news_date": "2026-12-28",
   "grid": [
-    "###E#####",
-    "###N####T",
-    "#DATA###R",
-    "#E#R####U",
-    "#B#Y####M",
-    "#U##SCOOP",
-    "#TEST####",
-    "####ALBUM",
-    "####R####"
+    "#####D###",
+    "#####A##P",
+    "##T##T##L",
+    "BURNHAM#A",
+    "##U###U#Y",
+    "##M#T#S#E",
+    "##PREMIER",
+    "####S#C##",
+    "#CAST####"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 4,
-      "answer": "ENTRY",
-      "clue": "Ousted prime minister Sheikh Hasina denied _____ into Bangladesh",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-        "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
-      "id": "2D",
-      "direction": "down",
-      "row": 2,
-      "col": 9,
-      "answer": "TRUMP",
-      "clue": "_____ says he will not sign bill that puts tight limits on AI chip exports",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-        "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
-      "id": "3A",
-      "direction": "across",
-      "row": 3,
-      "col": 2,
+      "col": 6,
       "answer": "DATA",
-      "clue": "From _____ centres to destructive toddlers: Edith Pritchett’s week in Venn diagrams – cartoon",
+      "clue": "Numbers that power the internet, now spotlighted in a cartoon about toddlers.",
       "topic": "current_affairs",
       "source": {
         "title": "From data centres to destructive toddlers: Edith Pritchett’s week in Venn diagrams – cartoon",
@@ -56,40 +28,54 @@
       }
     },
     {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "PLAYER",
+      "clue": "Loaned talent that earns loyalty bonuses, a hot topic in the Premier League.",
+      "topic": "sports",
+      "source": {
+        "title": "'Player farming' and loyalty bonuses - inside football's loan market",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo?at_medium=RSS&at_campaign=rss",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
       "id": "3D",
       "direction": "down",
       "row": 3,
-      "col": 2,
-      "answer": "DEBUT",
-      "clue": "Yomif Kejelcha did it on his _____ - but 11 seconds later than the man who went into the history books.",
-      "topic": "sports",
+      "col": 3,
+      "answer": "TRUMP",
+      "clue": "He vetoed a bill on AI chip limits, citing China relations.",
+      "topic": "current_affairs",
       "source": {
-        "title": "The athlete who made history 11 seconds too late",
-        "url": "https://www.bbc.co.uk/sport/athletics/articles/cr868d6wg9w3o?at_medium=RSS&at_campaign=rss",
+        "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+        "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
         "published_date": "2026-12-28"
       }
     },
     {
       "id": "4A",
       "direction": "across",
-      "row": 6,
-      "col": 5,
-      "answer": "SCOOP",
-      "clue": "Birth of a Culture by Grandmaster Flash and _____ Jackson review – hip-hop’s origin story",
-      "topic": "entertainment",
+      "row": 4,
+      "col": 1,
+      "answer": "BURNHAM",
+      "clue": "Prime minister whose 10‑year plan faces a 12‑month test in 2027.",
+      "topic": "current_affairs",
       "source": {
-        "title": "Birth of a Culture by Grandmaster Flash and Scoop Jackson review – hip-hop’s origin story",
-        "url": "https://www.theguardian.com/books/2026/dec/28/birth-of-a-culture-by-grandmaster-flash-and-scoop-jackson-review-hip-hops-origin-story",
+        "title": "Why the pressure on Burnham to deliver will ratchet up in 2027",
+        "url": "https://www.bbc.co.uk/news/articles/c6702ldj0r45o?at_medium=RSS&at_campaign=rss",
         "published_date": "2026-12-28"
       }
     },
     {
-      "id": "4D",
+      "id": "5D",
       "direction": "down",
-      "row": 6,
-      "col": 5,
-      "answer": "STAR",
-      "clue": "Shoegaze rippers, raw gay anthems – and is this Dexys’ last stand? Five-_____ albums you may have missed this year",
+      "row": 4,
+      "col": 7,
+      "answer": "MUSIC",
+      "clue": "...• More on the best _____ of 2026 • More on...",
       "topic": "entertainment",
       "source": {
         "title": "Shoegaze rippers, raw gay anthems – and is this Dexys’ last stand? Five-star albums you may have missed this year",
@@ -98,12 +84,12 @@
       }
     },
     {
-      "id": "5A",
-      "direction": "across",
-      "row": 7,
-      "col": 2,
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 5,
       "answer": "TEST",
-      "clue": "England call up spinner Leach for third _____",
+      "clue": "England’s new spinner added for the third match against South Africa.",
       "topic": "sports",
       "source": {
         "title": "England call up spinner Leach for third Test",
@@ -112,16 +98,30 @@
       }
     },
     {
-      "id": "6A",
+      "id": "7A",
       "direction": "across",
-      "row": 8,
-      "col": 5,
-      "answer": "ALBUM",
-      "clue": "Bing Crosby has US No 1 _____ for first time in 69 years, breaking chart record",
+      "row": 7,
+      "col": 3,
+      "answer": "PREMIER",
+      "clue": "Top‑flight league whose season feels chaotic amid a high‑profile case.",
+      "topic": "sports",
+      "source": {
+        "title": "Why does the Premier League season so far feel like a mess? | Jonathan Wilson",
+        "url": "https://www.theguardian.com/football/2026/dec/28/why-does-the-premier-league-season-feel-like-a-mess",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "CAST",
+      "clue": "A selection of 2026 films that may have slipped past mainstream audiences.",
       "topic": "entertainment",
       "source": {
-        "title": "Bing Crosby has US No 1 album for first time in 69 years, breaking chart record",
-        "url": "https://www.theguardian.com/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record",
+        "title": "The best films of 2026 … you might not have seen",
+        "url": "https://www.theguardian.com/culture/2026/dec/28/best-films-2026-you-might-not-have-seen",
         "published_date": "2026-12-28"
       }
     }
@@ -132,117 +132,89 @@
       "attempts": [
         {
           "word": "3D",
-          "guess": "DEBUT"
-        },
-        {
-          "word": "5A",
-          "guess": "TEST"
-        },
-        {
-          "word": "3A",
-          "guess": "DATA"
-        },
-        {
-          "word": "4D",
-          "guess": "STAR"
-        },
-        {
-          "word": "6A",
-          "guess": "ALBUM"
-        },
-        {
-          "word": "1D",
-          "guess": "ENTRY"
+          "guess": "TRUMP"
         },
         {
           "word": "4A",
-          "guess": "SCOOP"
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "1D",
+          "guess": "MIPS"
         },
         {
           "word": "2D",
-          "guess": "TRUMP"
+          "guess": "LOANED"
+        },
+        {
+          "word": "5D",
+          "guess": "ALBUM"
         }
       ],
-      "gave_up": false,
-      "words_solved": 8
+      "gave_up": true,
+      "words_solved": 2
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "6A",
-          "guess": "ALBUM"
-        },
-        {
-          "word": "4D",
-          "guess": "STAR"
-        },
-        {
-          "word": "4A",
-          "guess": "SCOOP"
-        },
-        {
-          "word": "2D",
-          "guess": "TRUMP"
-        },
-        {
-          "word": "5A",
-          "guess": "TEST"
-        },
-        {
           "word": "1D",
           "guess": ""
         },
         {
-          "word": "3A",
-          "guess": ""
+          "word": "2D",
+          "guess": "LOANED"
         },
         {
           "word": "3D",
+          "guess": "CHIPS"
+        },
+        {
+          "word": "4A",
           "guess": ""
         }
       ],
-      "gave_up": false,
-      "words_solved": 5
+      "gave_up": true,
+      "words_solved": 0
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "3A",
-          "guess": "DATA"
-        },
-        {
-          "word": "1D",
-          "guess": "ENTRY"
-        },
-        {
-          "word": "2D",
+          "word": "3D",
           "guess": "TRUMP"
         },
         {
           "word": "4A",
-          "guess": "SCOOP"
+          "guess": "BURNHAM"
         },
         {
-          "word": "4D",
-          "guess": "STAR"
+          "word": "1D",
+          "guess": "MIPS"
         },
         {
-          "word": "6A",
+          "word": "7A",
+          "guess": "PREMIER"
+        },
+        {
+          "word": "2D",
+          "guess": "LOANED"
+        },
+        {
+          "word": "5D",
           "guess": "ALBUM"
         },
         {
-          "word": "5A",
-          "guess": "TEST"
+          "word": "6D",
+          "guess": ""
         },
         {
-          "word": "3D",
+          "word": "8A",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 7
+      "words_solved": 3
     }
   ]
 }

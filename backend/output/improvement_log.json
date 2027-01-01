@@ -1,5 +1,6 @@
 {
-  "generated_at": "2026-12-31T18:42:37.551976+00:00",
+  "generated_at": "2027-01-01T10:13:39.736210+00:00",
+  "ai_mode": "groq:openai/gpt-oss-20b",
   "target_band": {
     "min": 5,
     "max": 6,
@@ -45,26 +46,26 @@
       },
       "persona_results": {
         "sports_fan": {
-          "words_solved": 0,
-          "gave_up": true,
-          "status": "too_hard",
+          "words_solved": 5,
+          "gave_up": false,
+          "status": "on_target",
           "on_topic_solved": 0,
           "on_topic_attempted": 1,
-          "off_topic_solved": 0,
-          "off_topic_attempted": 2,
-          "blank_attempts": 3,
-          "wrong_attempts": 0
+          "off_topic_solved": 5,
+          "off_topic_attempted": 7,
+          "blank_attempts": 1,
+          "wrong_attempts": 2
         },
         "entertainment_fan": {
-          "words_solved": 0,
-          "gave_up": true,
-          "status": "too_hard",
+          "words_solved": 5,
+          "gave_up": false,
+          "status": "on_target",
           "on_topic_solved": 0,
           "on_topic_attempted": 2,
-          "off_topic_solved": 0,
-          "off_topic_attempted": 2,
-          "blank_attempts": 4,
-          "wrong_attempts": 0
+          "off_topic_solved": 5,
+          "off_topic_attempted": 6,
+          "blank_attempts": 1,
+          "wrong_attempts": 2
         },
         "current_affairs_fan": {
           "words_solved": 5,
@@ -74,21 +75,15 @@
           "on_topic_attempted": 5,
           "off_topic_solved": 0,
           "off_topic_attempted": 3,
-          "blank_attempts": 3,
-          "wrong_attempts": 0
+          "blank_attempts": 1,
+          "wrong_attempts": 2
         }
       },
-      "in_target_count": 1,
+      "in_target_count": 3,
       "changes": [
-        "Shifted 1 slot from current_affairs to sports because sports_fan solved only 0/8 (target 5–6).",
-        "Shifted 1 slot from current_affairs to entertainment because entertainment_fan solved only 0/8 (target 5–6).",
-        "Lowered sports clue_difficulty 0.72 → 0.58 (help sports_fan: 0/8).",
-        "Lowered entertainment clue_difficulty 0.68 → 0.63 so headline-only readers like sports_fan solve more cross-topic clues.",
-        "Lowered current_affairs clue_difficulty 0.25 → 0.20 so headline-only readers like sports_fan solve more cross-topic clues.",
-        "Lowered entertainment clue_difficulty 0.63 → 0.49 (help entertainment_fan: 0/8).",
-        "Lowered sports clue_difficulty 0.58 → 0.53 so headline-only readers like entertainment_fan solve more cross-topic clues.",
-        "Reduced max_article_only_words 5 → 4 (avg=1.7/8, gave_up=['sports_fan', 'entertainment_fan']) so more answers appear in headlines.",
-        "Raised target_intersections 1 → 2 to give crossing-letter hints before low-patience personas hit their miss limit."
+        "Shift one current‑affairs word to entertainment to balance topic difficulty.",
+        "Increase current‑affairs clue difficulty from 0.25 to 0.45 to keep it challenging.",
+        "Reduce max article‑only words from 5 to 3 to tighten word selection and avoid over‑easy clues."
       ],
       "policy_before": {
         "topic_quotas": {
@@ -108,20 +103,21 @@
       },
       "policy_after": {
         "topic_quotas": {
-          "sports": 2,
+          "sports": 1,
           "entertainment": 3,
-          "current_affairs": 3
+          "current_affairs": 4
         },
         "clue_difficulty": {
-          "sports": 0.53,
-          "entertainment": 0.49,
-          "current_affairs": 0.2
+          "sports": 0.72,
+          "entertainment": 0.68,
+          "current_affairs": 0.45
         },
-        "max_article_only_words": 4,
-        "target_intersections": 2,
+        "max_article_only_words": 3,
+        "target_intersections": 1,
         "min_len": 4,
         "max_len": 8
       },
+      "updated_by": "groq:openai/gpt-oss-20b",
       "verification_pass": true
     },
     {
@@ -129,86 +125,83 @@
       "puzzle_id": "round-2",
       "news_date": "2026-12-25",
       "topic_counts": {
-        "sports": 2,
+        "sports": 1,
         "entertainment": 3,
-        "current_affairs": 3
+        "current_affairs": 4
       },
       "persona_results": {
         "sports_fan": {
-          "words_solved": 3,
+          "words_solved": 5,
           "gave_up": true,
-          "status": "too_hard",
-          "on_topic_solved": 2,
-          "on_topic_attempted": 2,
-          "off_topic_solved": 1,
-          "off_topic_attempted": 4,
-          "blank_attempts": 3,
-          "wrong_attempts": 0
+          "status": "on_target",
+          "on_topic_solved": 1,
+          "on_topic_attempted": 1,
+          "off_topic_solved": 4,
+          "off_topic_attempted": 7,
+          "blank_attempts": 1,
+          "wrong_attempts": 2
         },
         "entertainment_fan": {
           "words_solved": 6,
           "gave_up": false,
           "status": "on_target",
-          "on_topic_solved": 3,
-          "on_topic_attempted": 3,
-          "off_topic_solved": 3,
-          "off_topic_attempted": 5,
-          "blank_attempts": 2,
-          "wrong_attempts": 0
-        },
-        "current_affairs_fan": {
-          "words_solved": 2,
-          "gave_up": true,
-          "status": "too_hard",
           "on_topic_solved": 2,
           "on_topic_attempted": 3,
-          "off_topic_solved": 0,
+          "off_topic_solved": 4,
           "off_topic_attempted": 5,
-          "blank_attempts": 6,
-          "wrong_attempts": 0
+          "blank_attempts": 1,
+          "wrong_attempts": 1
+        },
+        "current_affairs_fan": {
+          "words_solved": 3,
+          "gave_up": false,
+          "status": "too_hard",
+          "on_topic_solved": 1,
+          "on_topic_attempted": 4,
+          "off_topic_solved": 2,
+          "off_topic_attempted": 4,
+          "blank_attempts": 4,
+          "wrong_attempts": 1
         }
       },
-      "in_target_count": 1,
+      "in_target_count": 2,
       "changes": [
-        "Shifted 1 slot from entertainment to sports because sports_fan solved only 3/8 (target 5–6).",
-        "Lowered sports clue_difficulty 0.53 → 0.42 (help sports_fan: 3/8).",
-        "Lowered entertainment clue_difficulty 0.49 → 0.44 so headline-only readers like sports_fan solve more cross-topic clues.",
-        "Lowered sports clue_difficulty 0.42 → 0.37 so headline-only readers like current_affairs_fan solve more cross-topic clues.",
-        "Lowered entertainment clue_difficulty 0.44 → 0.39 so headline-only readers like current_affairs_fan solve more cross-topic clues.",
-        "Reduced max_article_only_words 4 → 3 (avg=3.7/8, gave_up=['sports_fan', 'current_affairs_fan']) so more answers appear in headlines."
+        "Increase current_affairs difficulty to 0.60 to help the current_affairs_fan reach 5–6 words.",
+        "Keep other parameters unchanged as they already hit the target range."
       ],
       "policy_before": {
         "topic_quotas": {
-          "sports": 2,
+          "sports": 1,
           "entertainment": 3,
-          "current_affairs": 3
+          "current_affairs": 4
         },
         "clue_difficulty": {
-          "sports": 0.53,
-          "entertainment": 0.49,
-          "current_affairs": 0.2
+          "sports": 0.72,
+          "entertainment": 0.68,
+          "current_affairs": 0.45
         },
-        "max_article_only_words": 4,
-        "target_intersections": 2,
+        "max_article_only_words": 3,
+        "target_intersections": 1,
         "min_len": 4,
         "max_len": 8
       },
       "policy_after": {
         "topic_quotas": {
-          "sports": 3,
-          "entertainment": 2,
-          "current_affairs": 3
+          "sports": 1,
+          "entertainment": 3,
+          "current_affairs": 4
         },
         "clue_difficulty": {
-          "sports": 0.37,
-          "entertainment": 0.39,
-          "current_affairs": 0.2
+          "sports": 0.72,
+          "entertainment": 0.68,
+          "current_affairs": 0.6
         },
         "max_article_only_words": 3,
-        "target_intersections": 2,
+        "target_intersections": 1,
         "min_len": 4,
         "max_len": 8
       },
+      "updated_by": "groq:openai/gpt-oss-20b",
       "verification_pass": true
     },
     {
@@ -216,86 +209,89 @@
       "puzzle_id": "round-3",
       "news_date": "2026-12-26",
       "topic_counts": {
-        "sports": 3,
-        "entertainment": 2,
-        "current_affairs": 3
+        "sports": 1,
+        "entertainment": 3,
+        "current_affairs": 4
       },
       "persona_results": {
         "sports_fan": {
-          "words_solved": 5,
-          "gave_up": true,
-          "status": "on_target",
-          "on_topic_solved": 3,
-          "on_topic_attempted": 3,
-          "off_topic_solved": 2,
-          "off_topic_attempted": 5,
-          "blank_attempts": 3,
-          "wrong_attempts": 0
-        },
-        "entertainment_fan": {
-          "words_solved": 2,
-          "gave_up": true,
-          "status": "too_hard",
-          "on_topic_solved": 1,
-          "on_topic_attempted": 2,
-          "off_topic_solved": 1,
-          "off_topic_attempted": 4,
-          "blank_attempts": 4,
-          "wrong_attempts": 0
-        },
-        "current_affairs_fan": {
           "words_solved": 3,
           "gave_up": false,
           "status": "too_hard",
-          "on_topic_solved": 3,
+          "on_topic_solved": 1,
+          "on_topic_attempted": 1,
+          "off_topic_solved": 2,
+          "off_topic_attempted": 7,
+          "blank_attempts": 1,
+          "wrong_attempts": 4
+        },
+        "entertainment_fan": {
+          "words_solved": 4,
+          "gave_up": false,
+          "status": "too_hard",
+          "on_topic_solved": 2,
           "on_topic_attempted": 3,
-          "off_topic_solved": 0,
+          "off_topic_solved": 2,
           "off_topic_attempted": 5,
-          "blank_attempts": 5,
-          "wrong_attempts": 0
+          "blank_attempts": 2,
+          "wrong_attempts": 2
+        },
+        "current_affairs_fan": {
+          "words_solved": 5,
+          "gave_up": false,
+          "status": "on_target",
+          "on_topic_solved": 1,
+          "on_topic_attempted": 4,
+          "off_topic_solved": 4,
+          "off_topic_attempted": 4,
+          "blank_attempts": 1,
+          "wrong_attempts": 2
         }
       },
       "in_target_count": 1,
       "changes": [
-        "Shifted 1 slot from sports to entertainment because entertainment_fan solved only 2/8 (target 5–6).",
-        "Lowered entertainment clue_difficulty 0.39 → 0.25 (help entertainment_fan: 2/8).",
-        "Lowered sports clue_difficulty 0.37 → 0.32 so headline-only readers like entertainment_fan solve more cross-topic clues.",
-        "Lowered sports clue_difficulty 0.32 → 0.27 so headline-only readers like current_affairs_fan solve more cross-topic clues.",
-        "Lowered entertainment clue_difficulty 0.25 → 0.20 so headline-only readers like current_affairs_fan solve more cross-topic clues.",
-        "Reduced max_article_only_words 3 → 2 (avg=3.3/8, gave_up=['sports_fan', 'entertainment_fan']) so more answers appear in headlines."
+        "Increase sports quota to 2 to give the sports_fan more on‑topic words to solve.",
+        "Reduce entertainment quota to 2 to balance the overall difficulty after raising sports words.",
+        "Keep current affairs at 4 because the current_affairs_fan is already on target.",
+        "Lower sports clue difficulty to 0.60 to make the two sports words easier.",
+        "Raise entertainment clue difficulty slightly to 0.70 to keep it challenging but solvable.",
+        "Increase current affairs clue difficulty to 0.65 for a moderate challenge.",
+        "Reduce max_article_only_words to 2 to limit overly obscure words.",
+        "Raise target_intersections to 2 to encourage more cross‑word connections."
       ],
       "policy_before": {
         "topic_quotas": {
-          "sports": 3,
-          "entertainment": 2,
-          "current_affairs": 3
+          "sports": 1,
+          "entertainment": 3,
+          "current_affairs": 4
         },
         "clue_difficulty": {
-          "sports": 0.37,
-          "entertainment": 0.39,
-          "current_affairs": 0.2
+          "sports": 0.72,
+          "entertainment": 0.68,
+          "current_affairs": 0.6
         },
         "max_article_only_words": 3,
-        "target_intersections": 2,
+        "target_intersections": 1,
         "min_len": 4,
         "max_len": 8
       },
       "policy_after": {
         "topic_quotas": {
           "sports": 2,
-          "entertainment": 3,
-          "current_affairs": 3
+          "entertainment": 2,
+          "current_affairs": 4
         },
         "clue_difficulty": {
-          "sports": 0.27,
-          "entertainment": 0.2,
-          "current_affairs": 0.2
+          "sports": 0.6,
+          "entertainment": 0.7,
+          "current_affairs": 0.65
         },
         "max_article_only_words": 2,
         "target_intersections": 2,
         "min_len": 4,
         "max_len": 8
       },
+      "updated_by": "groq:openai/gpt-oss-20b",
       "verification_pass": true
     },
     {
@@ -304,59 +300,62 @@
       "news_date": "2026-12-27",
       "topic_counts": {
         "sports": 2,
-        "entertainment": 3,
-        "current_affairs": 3
+        "entertainment": 2,
+        "current_affairs": 4
       },
       "persona_results": {
         "sports_fan": {
-          "words_solved": 6,
+          "words_solved": 0,
+          "gave_up": true,
+          "status": "too_hard",
+          "on_topic_solved": 0,
+          "on_topic_attempted": 1,
+          "off_topic_solved": 0,
+          "off_topic_attempted": 2,
+          "blank_attempts": 2,
+          "wrong_attempts": 1
+        },
+        "entertainment_fan": {
+          "words_solved": 5,
           "gave_up": false,
           "status": "on_target",
-          "on_topic_solved": 2,
+          "on_topic_solved": 1,
           "on_topic_attempted": 2,
           "off_topic_solved": 4,
           "off_topic_attempted": 6,
-          "blank_attempts": 2,
-          "wrong_attempts": 0
-        },
-        "entertainment_fan": {
-          "words_solved": 7,
-          "gave_up": false,
-          "status": "too_easy",
-          "on_topic_solved": 3,
-          "on_topic_attempted": 3,
-          "off_topic_solved": 4,
-          "off_topic_attempted": 5,
-          "blank_attempts": 1,
+          "blank_attempts": 3,
           "wrong_attempts": 0
         },
         "current_affairs_fan": {
-          "words_solved": 6,
+          "words_solved": 3,
           "gave_up": false,
-          "status": "on_target",
+          "status": "too_hard",
           "on_topic_solved": 3,
-          "on_topic_attempted": 3,
-          "off_topic_solved": 3,
-          "off_topic_attempted": 5,
-          "blank_attempts": 2,
-          "wrong_attempts": 0
+          "on_topic_attempted": 4,
+          "off_topic_solved": 0,
+          "off_topic_attempted": 4,
+          "blank_attempts": 3,
+          "wrong_attempts": 2
         }
       },
-      "in_target_count": 2,
+      "in_target_count": 1,
       "changes": [
-        "Raised entertainment clue_difficulty 0.20 → 0.30 (entertainment_fan solved 7/8, too easy).",
-        "Increased max_article_only_words 2 → 3 (avg=6.3/8, too easy) to add deeper article-only clues."
+        "Increase sports quota to 3 to give more on‑topic words for the sports fan.",
+        "Reduce sports difficulty to 0.55 to make clues slightly easier.",
+        "Reduce current affairs quota to 3 and difficulty to 0.60 to balance overall difficulty.",
+        "Keep entertainment quota and difficulty unchanged as it hit the target.",
+        "Maintain max_article_only_words at 2 and target_intersections at 2 for consistency."
       ],
       "policy_before": {
         "topic_quotas": {
           "sports": 2,
-          "entertainment": 3,
-          "current_affairs": 3
+          "entertainment": 2,
+          "current_affairs": 4
         },
         "clue_difficulty": {
-          "sports": 0.27,
-          "entertainment": 0.2,
-          "current_affairs": 0.2
+          "sports": 0.6,
+          "entertainment": 0.7,
+          "current_affairs": 0.65
         },
         "max_article_only_words": 2,
         "target_intersections": 2,
@@ -365,20 +364,21 @@
       },
       "policy_after": {
         "topic_quotas": {
-          "sports": 2,
-          "entertainment": 3,
+          "sports": 3,
+          "entertainment": 2,
           "current_affairs": 3
         },
         "clue_difficulty": {
-          "sports": 0.27,
-          "entertainment": 0.3,
-          "current_affairs": 0.2
+          "sports": 0.55,
+          "entertainment": 0.7,
+          "current_affairs": 0.6
         },
-        "max_article_only_words": 3,
+        "max_article_only_words": 2,
         "target_intersections": 2,
         "min_len": 4,
         "max_len": 8
       },
+      "updated_by": "groq:openai/gpt-oss-20b",
       "verification_pass": true
     },
     {
@@ -386,83 +386,84 @@
       "puzzle_id": "round-5",
       "news_date": "2026-12-28",
       "topic_counts": {
-        "sports": 2,
-        "entertainment": 3,
+        "sports": 3,
+        "entertainment": 2,
         "current_affairs": 3
       },
       "persona_results": {
         "sports_fan": {
-          "words_solved": 8,
-          "gave_up": false,
-          "status": "too_easy",
-          "on_topic_solved": 2,
-          "on_topic_attempted": 2,
-          "off_topic_solved": 6,
-          "off_topic_attempted": 6,
+          "words_solved": 2,
+          "gave_up": true,
+          "status": "too_hard",
+          "on_topic_solved": 0,
+          "on_topic_attempted": 1,
+          "off_topic_solved": 2,
+          "off_topic_attempted": 4,
           "blank_attempts": 0,
-          "wrong_attempts": 0
+          "wrong_attempts": 3
         },
         "entertainment_fan": {
-          "words_solved": 5,
-          "gave_up": false,
-          "status": "on_target",
-          "on_topic_solved": 3,
-          "on_topic_attempted": 3,
-          "off_topic_solved": 2,
-          "off_topic_attempted": 5,
-          "blank_attempts": 3,
-          "wrong_attempts": 0
+          "words_solved": 0,
+          "gave_up": true,
+          "status": "too_hard",
+          "on_topic_solved": 0,
+          "on_topic_attempted": 0,
+          "off_topic_solved": 0,
+          "off_topic_attempted": 4,
+          "blank_attempts": 2,
+          "wrong_attempts": 2
         },
         "current_affairs_fan": {
-          "words_solved": 7,
+          "words_solved": 3,
           "gave_up": false,
-          "status": "too_easy",
-          "on_topic_solved": 3,
+          "status": "too_hard",
+          "on_topic_solved": 2,
           "on_topic_attempted": 3,
-          "off_topic_solved": 4,
+          "off_topic_solved": 1,
           "off_topic_attempted": 5,
-          "blank_attempts": 1,
-          "wrong_attempts": 0
+          "blank_attempts": 2,
+          "wrong_attempts": 3
         }
       },
-      "in_target_count": 1,
+      "in_target_count": 0,
       "changes": [
-        "Raised sports clue_difficulty 0.27 → 0.43 (sports_fan solved 8/8, too easy).",
-        "Raised current_affairs clue_difficulty 0.20 → 0.30 (current_affairs_fan solved 7/8, too easy).",
-        "Increased max_article_only_words 3 → 4 (avg=6.7/8, too easy) to add deeper article-only clues."
+        "Lower overall difficulty to help personas reach 5–6 words.",
+        "Reduce article‑only words to 1 to avoid over‑specific clues.",
+        "Drop target intersections to 1 to give more independent clues."
       ],
       "policy_before": {
         "topic_quotas": {
-          "sports": 2,
-          "entertainment": 3,
+          "sports": 3,
+          "entertainment": 2,
           "current_affairs": 3
         },
         "clue_difficulty": {
-          "sports": 0.27,
-          "entertainment": 0.3,
-          "current_affairs": 0.2
+          "sports": 0.55,
+          "entertainment": 0.7,
+          "current_affairs": 0.6
         },
-        "max_article_only_words": 3,
+        "max_article_only_words": 2,
         "target_intersections": 2,
         "min_len": 4,
         "max_len": 8
       },
       "policy_after": {
         "topic_quotas": {
-          "sports": 2,
-          "entertainment": 3,
+          "sports": 3,
+          "entertainment": 2,
           "current_affairs": 3
         },
         "clue_difficulty": {
-          "sports": 0.43,
-          "entertainment": 0.3,
-          "current_affairs": 0.3
+          "sports": 0.45,
+          "entertainment": 0.6,
+          "current_affairs": 0.55
         },
-        "max_article_only_words": 4,
-        "target_intersections": 2,
+        "max_article_only_words": 1,
+        "target_intersections": 1,
         "min_len": 4,
         "max_len": 8
       },
+      "updated_by": "groq:openai/gpt-oss-20b",
       "verification_pass": true
     }
   ],
@@ -472,42 +473,42 @@
       "news_date": "2026-12-29",
       "verification_pass": true,
       "topic_counts": {
-        "sports": 2,
-        "entertainment": 3,
+        "sports": 3,
+        "entertainment": 2,
         "current_affairs": 3
       },
       "persona_results": {
         "sports_fan": {
-          "words_solved": 5,
+          "words_solved": 2,
           "gave_up": true,
-          "status": "on_target",
-          "on_topic_solved": 2,
-          "on_topic_attempted": 2,
-          "off_topic_solved": 3,
-          "off_topic_attempted": 6,
-          "blank_attempts": 3,
-          "wrong_attempts": 0
-        },
-        "entertainment_fan": {
-          "words_solved": 7,
-          "gave_up": false,
-          "status": "too_easy",
-          "on_topic_solved": 3,
-          "on_topic_attempted": 3,
-          "off_topic_solved": 4,
-          "off_topic_attempted": 5,
-          "blank_attempts": 1,
-          "wrong_attempts": 0
-        },
-        "current_affairs_fan": {
-          "words_solved": 3,
-          "gave_up": false,
           "status": "too_hard",
           "on_topic_solved": 1,
           "on_topic_attempted": 3,
-          "off_topic_solved": 2,
+          "off_topic_solved": 1,
+          "off_topic_attempted": 3,
+          "blank_attempts": 3,
+          "wrong_attempts": 1
+        },
+        "entertainment_fan": {
+          "words_solved": 2,
+          "gave_up": true,
+          "status": "too_hard",
+          "on_topic_solved": 2,
+          "on_topic_attempted": 2,
+          "off_topic_solved": 0,
+          "off_topic_attempted": 4,
+          "blank_attempts": 4,
+          "wrong_attempts": 0
+        },
+        "current_affairs_fan": {
+          "words_solved": 6,
+          "gave_up": false,
+          "status": "on_target",
+          "on_topic_solved": 3,
+          "on_topic_attempted": 3,
+          "off_topic_solved": 3,
           "off_topic_attempted": 5,
-          "blank_attempts": 5,
+          "blank_attempts": 2,
           "wrong_attempts": 0
         }
       },
@@ -518,34 +519,12 @@
       "news_date": "2026-12-30",
       "verification_pass": true,
       "topic_counts": {
-        "sports": 2,
-        "entertainment": 3,
+        "sports": 3,
+        "entertainment": 2,
         "current_affairs": 3
       },
       "persona_results": {
         "sports_fan": {
-          "words_solved": 4,
-          "gave_up": true,
-          "status": "too_hard",
-          "on_topic_solved": 2,
-          "on_topic_attempted": 2,
-          "off_topic_solved": 2,
-          "off_topic_attempted": 5,
-          "blank_attempts": 3,
-          "wrong_attempts": 0
-        },
-        "entertainment_fan": {
-          "words_solved": 8,
-          "gave_up": false,
-          "status": "too_easy",
-          "on_topic_solved": 3,
-          "on_topic_attempted": 3,
-          "off_topic_solved": 5,
-          "off_topic_attempted": 5,
-          "blank_attempts": 0,
-          "wrong_attempts": 0
-        },
-        "current_affairs_fan": {
           "words_solved": 6,
           "gave_up": false,
           "status": "on_target",
@@ -555,51 +534,73 @@
           "off_topic_attempted": 5,
           "blank_attempts": 2,
           "wrong_attempts": 0
+        },
+        "entertainment_fan": {
+          "words_solved": 6,
+          "gave_up": false,
+          "status": "on_target",
+          "on_topic_solved": 2,
+          "on_topic_attempted": 2,
+          "off_topic_solved": 4,
+          "off_topic_attempted": 6,
+          "blank_attempts": 2,
+          "wrong_attempts": 0
+        },
+        "current_affairs_fan": {
+          "words_solved": 7,
+          "gave_up": false,
+          "status": "too_easy",
+          "on_topic_solved": 3,
+          "on_topic_attempted": 3,
+          "off_topic_solved": 4,
+          "off_topic_attempted": 5,
+          "blank_attempts": 1,
+          "wrong_attempts": 0
         }
       },
-      "in_target_count": 1
+      "in_target_count": 2
     },
     {
       "puzzle_id": "final-3",
       "news_date": "2026-12-31",
       "verification_pass": true,
       "topic_counts": {
-        "sports": 2,
-        "entertainment": 3,
+        "sports": 3,
+        "entertainment": 2,
         "current_affairs": 3
       },
       "persona_results": {
         "sports_fan": {
-          "words_solved": 8,
+          "words_solved": 7,
           "gave_up": false,
           "status": "too_easy",
-          "on_topic_solved": 2,
-          "on_topic_attempted": 2,
-          "off_topic_solved": 6,
-          "off_topic_attempted": 6,
-          "blank_attempts": 0,
+          "on_topic_solved": 3,
+          "on_topic_attempted": 3,
+          "off_topic_solved": 4,
+          "off_topic_attempted": 5,
+          "blank_attempts": 1,
           "wrong_attempts": 0
         },
         "entertainment_fan": {
-          "words_solved": 8,
-          "gave_up": false,
-          "status": "too_easy",
-          "on_topic_solved": 3,
-          "on_topic_attempted": 3,
-          "off_topic_solved": 5,
-          "off_topic_attempted": 5,
-          "blank_attempts": 0,
+          "words_solved": 0,
+          "gave_up": true,
+          "status": "too_hard",
+          "on_topic_solved": 0,
+          "on_topic_attempted": 1,
+          "off_topic_solved": 0,
+          "off_topic_attempted": 3,
+          "blank_attempts": 4,
           "wrong_attempts": 0
         },
         "current_affairs_fan": {
-          "words_solved": 8,
+          "words_solved": 4,
           "gave_up": false,
-          "status": "too_easy",
+          "status": "too_hard",
           "on_topic_solved": 3,
           "on_topic_attempted": 3,
-          "off_topic_solved": 5,
+          "off_topic_solved": 1,
           "off_topic_attempted": 5,
-          "blank_attempts": 0,
+          "blank_attempts": 4,
           "wrong_attempts": 0
         }
       },
@@ -608,17 +609,17 @@
   ],
   "final_policy": {
     "topic_quotas": {
-      "sports": 2,
-      "entertainment": 3,
+      "sports": 3,
+      "entertainment": 2,
       "current_affairs": 3
     },
     "clue_difficulty": {
-      "sports": 0.43,
-      "entertainment": 0.3,
-      "current_affairs": 0.3
+      "sports": 0.45,
+      "entertainment": 0.6,
+      "current_affairs": 0.55
     },
-    "max_article_only_words": 4,
-    "target_intersections": 2,
+    "max_article_only_words": 1,
+    "target_intersections": 1,
     "min_len": 4,
     "max_len": 8
   }
